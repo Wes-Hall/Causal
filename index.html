@@ -1,129 +1,722 @@
-<!doctype html><html lang="en-GB"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cause & Effect • The neighbour effect</title>
-<style>
-*{box-sizing:border-box}body{margin:0;background:#faf9f3;color:#173e35;font:17px/1.6 system-ui,sans-serif}button,a,input{touch-action:manipulation}button,select{font:inherit;font-size:15px;font-weight:650;border:0;border-radius:12px;padding:12px 18px;background:#e8efe7;color:inherit;cursor:pointer}button:hover{filter:brightness(.94)}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #db842b;outline-offset:3px}a{color:#12664e}svg{display:block}header{background:#fffef9;border-bottom:1px solid #dedfd4}header>div,main,footer{width:min(1140px,92%);margin:auto}header>div,nav,.row,.brand,.xp,nav button,.primary{display:flex;align-items:center;gap:10px}header>div,.row{justify-content:space-between}header>div{min-height:80px}.brand{font: bold 26px Georgia;letter-spacing:-1px}nav button{background:none;color:#51655e}nav .on{color:#126149;background:#e3f1e7}.xp{background:#fff1be;border-radius:30px;padding:6px 16px;font-size:15px;font-weight:750}main{padding:30px 0 55px}.hero{position:relative;isolation:isolate;background:#e3f1e6;border-radius:26px;overflow:hidden;padding:42px 5%;margin-bottom:36px}.hero>svg{position:absolute;height:100%;width:64%;right:0;top:0;z-index:-1}.tag,small{font:bold 12px/1.5 ui-monospace,monospace;letter-spacing:1.55px;text-transform:uppercase;color:#33715c}h1,h2,h3,p{margin:0 0 16px}h1,h2{font: bold clamp(36px,4vw,53px)/1.06 Georgia,serif;letter-spacing:-1.7px}h1{font-size:clamp(56px,6vw,82px);letter-spacing:-3px;line-height:.97;margin:16px 0}i{color:#17775a}.hero p{max-width:43%;line-height:1.5;margin-bottom:23px}.primary{display:inline-flex;background:#145b46;color:white;justify-content:center;padding:14px 23px;gap:18px}.grid{display:grid;grid-template-columns:265px 1fr;gap:45px}aside{padding-top:12px}.track{background:#e3e6db;height:7px;border-radius:6px;margin:12px 0 22px;overflow:hidden}.track div{background:#259570;height:100%}.step{display:flex;align-items:center;gap:13px;background:none;width:100%;text-align:left;padding:11px 10px;color:#53675e}.step.on{background:#e0efe4;color:#145b46}.step span,.letter{flex:none;display:grid;place-items:center;border-radius:50%;width:32px;height:32px;background:#fff;border:1px solid #d6ded4;font-size:14px}.step.on span,.done span{background:#17674f;color:white}.panel{background:#fffefa;border:1px solid #dfe4d9;border-radius:22px;padding:clamp(20px,3.4vw,46px);min-width:0}.solo{max-width:790px;margin:15px auto}h2{font-size:clamp(30px,3.2vw,42px);margin:10px 0 18px}h3{font-size:20px;line-height:1.4;margin-top:25px}p{color:#405850}.box,.feedback,details{background:#eef4eb;padding:20px;border-radius:16px;margin:20px 0}.box p:last-child,.feedback p:last-child{margin:0}.choice{display:flex;gap:12px;align-items:center;text-align:left;width:100%;margin:9px 0;border:1px solid #d8ded4;background:white;font-size:16px}.choice.good,.good{background:#dbf3e1;border-color:#329463}.wrong{background:#ffe9db;border-color:#bc6937}.choice:disabled{opacity:1;color:inherit;cursor:default}.bar{height:20px;background:#218567;border-radius:5px}.bars{display:grid;grid-template-columns:auto 1fr auto;gap:10px 16px;align-items:center;font-size:15px}.muted,footer{font-size:14px;color:#586c62}.big{font:bold 36px Georgia;color:#13684e}input{width:100%;accent-color:#167052;margin:18px 0}summary{cursor:pointer;font-weight:bold}details p{margin:12px 0 0}.flip{width:100%;display:grid;align-content:space-between;min-height:320px;padding:30px 7%;margin:15px 0;background:#154d40;color:#fffdf3;font:26px/1.35 Georgia}.flip small{color:#bfe4cf}.flip.back{background:#e3f1e6;color:#153e35}.back small{color:#24634c}.wrap{flex-wrap:wrap}footer{padding:22px 0 38px;border-top:1px solid #ddd}footer button{padding:6px;background:none;text-decoration:underline}.chart{width:100%;max-height:270px}#lesson{scroll-margin-top:16px}.flow{text-align:center;color:#155640;font-weight:700}.flow b{display:block;color:#a85224}.tag{display:flex;gap:9px;align-items:center}.tag:before{content:'';width:23px;height:2px;background:currentColor}
-@media(min-width:741px){.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#e3f1e6 39%,transparent 60%);z-index:-1}.hero>svg{z-index:-2}}@media(max-width:900px){.grid{grid-template-columns:210px 1fr;gap:18px}nav button{padding:11px 9px}.hero>svg{width:57%}.hero p{max-width:48%}.step{font-size:14px}}
-@media(max-width:740px){header>div{flex-wrap:wrap;padding:13px 0 9px}.brand{font-size:23px}nav{order:3;width:100%;justify-content:space-between;gap:0}nav button{font-size:13px;gap:5px;padding:9px 7px}main{padding-top:16px}.hero{padding:26px 23px 0;margin-bottom:20px}.hero>svg{position:relative;width:120%;height:auto;margin:-5% -10% 0}.hero p{max-width:none;font-size:16px;margin-bottom:15px}h1{font-size:clamp(44px,11.6vw,66px);letter-spacing:-2px}.grid{display:block}.steps{position:relative;display:flex;overflow:auto;margin-bottom:12px}.step{white-space:nowrap;width:auto;padding:8px}.track{margin:8px 0}.panel{padding:20px 16px}.box,.feedback,details{padding:14px}.choice{padding:11px}.bars{gap:8px;font-size:13px}.flip{font-size:23px}.primary{padding:13px 16px}body{font-size:16px}.tag,small{font-size:11px}.xp{padding:6px 10px}}
+<!doctype html><html lang="en-GB"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cause & Effect</title><style>*{box-sizing:border-box}body{--bg:#faf9f3;--fg:#153e37;--paper:#fffefa;--light:#e6f1e8;--line:#d9e2d9;--dim:#506961;--link:#126657;margin:0;background:var(--bg);color:var(--fg);font:17px/1.58 system-ui,sans-serif}body.dark{--bg:#102825;--paper:#183832;--fg:#fff9e6;--light:#234942;--line:#41615a;--dim:#c4d9d3;--link:#91dfbb;color-scheme:dark}
+.outer{width:min(1140px,92%);margin:auto}.row,.logo,nav,.btn,.actions{display:flex;align-items:center;gap:12px}.row{justify-content:space-between;flex-wrap:wrap}.actions{flex-wrap:wrap}header{background:var(--paper);border-bottom:1px solid var(--line)}header .row{min-height:78px}.logo{font:bold 26px Georgia;letter-spacing:-1px;color:var(--fg);text-decoration:none}nav{gap:5px}nav a,button,.btn,select{font:650 15px/1.4 system-ui,sans-serif;padding:11px 15px;border:none;border-radius:12px;cursor:pointer;background:var(--light);color:var(--fg);text-decoration:none}nav a{background:none;color:var(--dim)}nav .active{background:var(--light);color:var(--link)}a{color:var(--link);text-underline-offset:3px}#theme{font-size:23px;padding:3px 11px;border-radius:50%}.btn{display:inline-flex}.solid{background:#126552;color:white;padding:14px 21px}.dark .solid{background:#146d59}a:hover,button:hover{filter:brightness(.92);text-decoration:underline}button:disabled{opacity:.6;cursor:default}button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #e59433;outline-offset:3px}main{padding:30px 0 60px}footer{padding:22px 0 36px;border-top:1px solid var(--line);font-size:14px}.hero{position:relative;overflow:hidden;border-radius:28px;background:#e4f2ea;color:#103d35;padding:44px 5%;isolation:isolate}.hero svg{position:absolute;right:0;bottom:0;height:100%;width:65%;z-index:-2}.hero:before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#e4f2ea 36%,transparent 60%);z-index:-1}.hero p{color:#30564b;max-width:44%}.hero small{color:#246755}.hero .btn{gap:20px}.hero i{color:#16745e}
+h1,h2,h3{font: bold clamp(36px,4.5vw,54px)/1.07 Georgia;letter-spacing:-1.7px;margin:12px 0 18px}.hero h1{font-size:clamp(50px,5.7vw,78px);letter-spacing:-2.9px;line-height:.99;margin:17px 0}h2{font-size:34px;letter-spacing:-1px}h3{font-size:23px;letter-spacing:-.4px;margin:10px 0}small,.tag{font:bold 12px/1.5 monospace;letter-spacing:1.4px;text-transform:uppercase;color:var(--link)}p{margin:0 0 20px;color:var(--dim)}.muted{color:var(--dim);font-size:14px}.head{margin:28px 0 12px}.homegrid{display:grid;grid-template-columns:1.65fr 1fr;gap:30px}.panel,details,dialog,.tile{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:26px;min-width:0;color:var(--fg)}.tile{display:flex;gap:16px;align-items:center;padding:16px 19px;border-radius:16px;text-decoration:none;margin-bottom:10px}.tile:hover{border-color:var(--link);text-decoration:none}.tile b{display:block}.tile span:last-child{margin-left:auto}.badge{background:var(--light);border-radius:50%;width:43px;height:43px;display:grid;place-items:center;flex:none;font:bold 18px Georgia}.feature{display:block;text-decoration:none;margin-bottom:14px;overflow:hidden}.feature svg{width:100%;height:105px}.feature p{margin-bottom:0}.peach{background:#ffe1c7;color:#463523}.peach small,.peach p{color:#714123}.mint{background:var(--light)}.track{height:7px;background:var(--line);border-radius:6px;margin:10px 0 22px}.track div{height:100%;background:#249578;border-radius:6px}.read{max-width:800px;margin:auto}.read>.panel{margin:18px 0;padding:clamp(18px,4vw,42px)}.box,details{margin:18px 0;padding:20px;border-radius:15px;background:var(--light)}.box p:last-child,details p:last-child{margin-bottom:0}details{background:var(--paper)}summary{cursor:pointer;font-weight:700}details[open] summary{margin-bottom:14px}.word{background:none;color:var(--link);border-radius:0;border-bottom:1px dashed;padding:0;font:inherit;font-weight:650}.choice{display:block;margin:9px 0;width:100%;text-align:left;padding:15px}.choice.selected{outline:2px solid var(--link)}.choice:disabled{opacity:1}.note{border-left:4px solid #dd8c4e;padding-left:17px;margin:18px 0}.big{font:bold 32px Georgia}.cols{display:grid;grid-template-columns:1fr 1fr;gap:16px}.cols>*{min-width:0}input[type=range]{width:100%;accent-color:#178168;margin:10px 0 15px}label{display:block;font-size:15px;font-weight:650}input:not([type=range]),textarea{background:var(--paper);color:var(--fg);padding:12px;border:1px solid var(--line);border-radius:10px;font:inherit;width:100%}dialog{width:min(94%,580px);max-height:85vh}dialog::backdrop{background:#0c332dbc}.close{float:right}pre{overflow:auto;font-size:14px;background:#143630;color:#e6f1e8;padding:16px;border-radius:12px}iframe{width:100%;border:1px solid var(--line);height:82vh;border-radius:16px}table{width:100%;text-align:left;border-collapse:collapse;font-size:15px}td,th{border-bottom:1px solid var(--line);padding:9px 3px}.bar{height:14px;background:#25866c;border-radius:4px}.pool{display:grid;grid-template-columns:repeat(10,1fr);gap:5px}.pool span{background:#d5ded8;color:#31443f;text-align:center;border-radius:5px}.pool .yes{background:#166756;color:white}.pool .extra{background:#fac48c;color:#503012}.card{min-height:220px;background:#174d42;color:white;display:grid;align-content:center;font:27px/1.35 Georgia;padding:26px;border-radius:17px;margin:18px 0}.sections{margin-top:22px}.steps{display:flex;gap:5px}.steps a{flex:1;text-align:center;background:var(--light);border-radius:6px;text-decoration:none}.steps a.active{background:#166756;color:#fff}li{margin-bottom:8px}select{max-width:100%}
+@media(max-width:950px){header .row{padding:12px 0}nav{order:3;width:100%;overflow:auto;justify-content:space-between}nav a{padding:9px 10px}.hero svg{width:58%}.hero p{max-width:50%}.hero:before{background:linear-gradient(90deg,#e4f2ea 41%,transparent 70%)}}
+@media(max-width:735px){body{font-size:16px}.hero{padding:24px 21px 0}.hero svg{position:relative;width:120%;height:auto;margin:-5% -10% -3%;display:block}.hero:before{display:none}.hero h1{font-size:clamp(39px,11vw,60px);letter-spacing:-1.7px}.hero p{max-width:none}.homegrid,.cols{grid-template-columns:1fr;gap:4px}main{padding-top:15px}.panel,.tile,.box{padding:15px}.tile{gap:10px}.tile b{line-height:1.3}nav{flex-wrap:wrap;display:grid;grid-template-columns:repeat(3,1fr)}nav a{text-align:center;font-size:14px;padding:8px 2px}.head{margin-top:18px}.row{gap:8px}h2{font-size:29px}small{font-size:11px}.logo{font-size:23px}.badge{width:34px;height:34px}.btn,button{font-size:14px}table{font-size:13px}.pool{gap:3px}h1{font-size:34px}.read>.panel{padding:16px}.big{font-size:28px}}
+
 </style>
-<header><div><div class="brand"><svg width="37" height="37" viewBox="0 0 40 40"><path d="M8 29L19 9 32 29H8" fill="none" stroke="#155941" stroke-width="3"/><circle cx="8" cy="29" r="7" fill="#16745a"/><circle cx="20" cy="9" r="7" fill="#ed975c"/><circle cx="32" cy="29" r="7" fill="#155941"/></svg>Cause &amp; Effect</div><nav></nav><div class="xp"><svg width="17" height="21" viewBox="0 0 18 22"><path d="M11 1L2 13H8L7 21 16 8H10Z" fill="#f5af26" stroke="#976106" stroke-linejoin="round"/></svg><span id="points"></span></div></div></header>
-<main></main><footer><div>Based on Andrés Barrios Fernández (2019), <a href="https://cep.lse.ac.uk/pubs/download/dp1653.pdf" target="_blank" rel="noopener">Should I Stay or Should I Go? Neighbors’ Effects on University Enrollment ↗</a></div><div class="row wrap"><span id="storage">Progress saved in this browser.</span><button onclick="resetAll()">Reset progress</button></div></footer>
+<header><div class="row outer"><a href="#home" class="logo"><svg viewBox="0 0 42 42" width="36" height="36"><path d="M7 32L20 9 34 32H7" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="8" cy="31" r="7" fill="#16816c"/><circle cx="20" cy="9" r="7" fill="#ef885e"/><circle cx="33" cy="31" r="7" fill="currentColor"/></svg>Cause &amp; Effect</a><nav></nav><button id="theme" aria-label="Toggle dark mode" onclick="st.dark=!st.dark;save()">◐</button></div></header>
+<main class="outer"></main><footer class="outer row"><span id="saved"></span><a href="#sources">Sources &amp; study guide ↗</a></footer>
+<dialog><button onclick="this.parentNode.close()" class="close">Close ×</button><div id="entry"></div></dialog>
 <script>
-const $=s=>document.querySelector(s),key='cause-effect-neighbours-v1';
-let state={wins:[],known:[],page:0,again:[]},mode=0,deck=[],round=[],score=0,miss=[],flipped=false;
-function unavailable(){$('#storage').textContent='Storage unavailable. Progress lasts for this session.'}
-try{Object.assign(state,JSON.parse(localStorage.getItem(key)))}catch{unavailable()}
-function save(){try{localStorage.setItem(key,JSON.stringify(state))}catch{unavailable()}$('#points').textContent=(state.wins.length*10+state.known.length*5)+' XP'}
-function resetAll(){if(confirm('Clear all lesson, card and challenge progress?')){state={wins:[],known:[],page:0,again:[]};go(0)}}
-function icon(d){return '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="'+d+'"/></svg>'}
-const icons=['M12 6Q7 3 2 5V19Q7 17 12 20Q17 17 22 19V5Q17 3 12 6V20','M7 8H21V21H7ZM3 16V3H16','M6 3H18V9Q18 15 12 15Q6 15 6 9ZM6 5H2Q2 11 7 11M18 5H22Q22 11 17 11M12 15V20M7 21H17'];
-const arrow=icon('M4 12H20M14 6L20 12L14 18');
-function tree(x,y,s,c='#20634f'){return `<g transform="translate(${x} ${y}) scale(${s})"><ellipse cy="-40" rx="18" ry="40" fill="${c}"/><path d="M0 0V-57M0 -27L-10 -41M0 -38L8 -49" stroke="#153f3b" stroke-width="2" fill="none"/></g>`}
-function house(x,y,s,wall,roof){return `<g transform="translate(${x} ${y}) scale(${s})"><path fill="${wall}" d="M0 0V-62L39 -93 80 -62H137V0Z"/><path fill="#153c3e" opacity=".23" d="M79 0V-62H137V0"/><path fill="${roof}" d="M38 -99H106L147 -59H78Z"/><path fill="none" stroke="#173d40" stroke-width="5" d="M-6 -57L38 -97 79 -58H145"/><path fill="#17484a" d="M34 0V-36H51V0M11 -40H25V-20H11ZM58 -40H71V-20H58ZM91 -42H105V-21H91ZM116 -42H129V-21H116ZM32 -65H46V-51H32Z"/><path stroke="#fbe5a7" d="M11 -31H25M58 -31H71M91 -32H105M116 -32H129M39 -65V-51"/></g>`}
-
-function scene(){return `<svg viewBox="0 0 700 430" preserveAspectRatio="xMaxYMax slice" aria-hidden="true"><defs><linearGradient id="fade"><stop stop-color="#e3f1e6"/><stop offset="1" stop-color="#e3f1e6" stop-opacity="0"/></linearGradient></defs>
-<circle cx="478" cy="110" r="75" fill="#ffca66"/><path fill="#fffdf1" d="M100 112q10 -16 38 -13q26 -40 64 -2q30 -8 48 15ZM508 75q20 -16 40 -11q20 -32 52 -6q29 -8 45 17Z"/>
-<path fill="#a9cec4" d="M0 280L155 149 203 167 332 50 370 86 385 82 491 174 594 100 700 182V430H0"/>
-<path fill="#fffdf4" d="M253 122L332 50 370 86 385 82 436 127 382 104 392 123 338 83 317 119 318 95 280 126 292 102Z"/>
-<path fill="#7aaea4" d="M332 50L270 178 376 130 460 196 522 162 624 87 700 146V377H0V290L176 177 221 203Z" opacity=".65"/>
-<path fill="#fffdf4" d="M570 127L624 87 675 127 630 110 636 124 611 109Z"/>
-<path fill="#5c9782" d="M0 261Q118 173 254 231T535 205Q640 157 700 191V430H0"/>
-<path fill="#356f61" d="M0 351Q110 220 293 266Q402 288 488 248Q588 203 700 221V430H0"/>
-<g stroke="#244b45" stroke-width="2" fill="none"><path d="M223 67q11 -3 16 6q3 -9 15 -10M264 43q8 -2 12 5q4 -7 11 -7M414 55q9 -1 13 6q4 -8 13 -7"/></g>
-${tree(414,262,1.1)}${tree(668,268,1.55)}${tree(640,264,1.1,'#63955c')}
-<g transform="translate(442 247)"><rect x="0" y="-66" width="176" height="66" fill="#f6d79b"/><path d="M-7 -65L10 -83H165L184 -65Z" fill="#ab503d"/><path d="M66 -90V-115Q88 -155 110 -115V-90" fill="#276159"/><path stroke="#1e4944" stroke-width="2" d="M88 -130V-158"/><path fill="#d76845" d="M89 -158l24 6 -24 7"/><path fill="#ffedc4" d="M61 -80V-113H115V-80"/><circle cx="88" cy="-99" r="9" fill="#25544a"/><path d="M88 -106V-99L94 -96" fill="none" stroke="white" stroke-width="2"/>
-${Array.from({length:10},(_,i)=>'<path fill="#304f46" d="M'+(7+17*i)+' -52h9v18h-9zm0 25h9v18h-9z"/>').join('')}
-<path d="M39 0V-65H137V0" fill="#c38761"/><path d="M33 -63L88 -92 143 -63Z" fill="#fff4d0" stroke="#634637" stroke-width="3"/><path stroke="#ffe9bb" stroke-width="10" d="M49 -61V0M69 -61V0M107 -61V0M127 -61V0"/><path d="M80 0V-29Q88 -44 96 -29V0" fill="#244944"/></g>
-<path fill="#94b866" d="M0 303Q175 251 350 263T700 235V430H0"/>
-<path fill="#f9dc9a" d="M518 246Q601 259 466 281T584 327L627 301Q417 293 530 275T538 246Z"/>
-${tree(369,302,1.4,'#387354')}${tree(395,303,.95,'#709c50')}${house(198,310,.86,'#f9d283','#b4513d')}${house(308,328,.62,'#ffefd4','#355652')}${tree(172,351,1.55)}${tree(597,321,1.3)}
-<path d="M0 330Q144 282 347 321T700 295V430H0" fill="#4f8852"/>
-${house(407,392,1.24,'#fce3ac','#ce6542')}${house(593,366,1.15,'#eca15f','#8e4836')}${tree(574,387,1.6,'#2d7358')}${tree(377,401,1.7,'#8eaa46')}${house(159,424,1.45,'#f5b261','#274c4a')}${tree(128,427,1.45,'#3b795d')}
-<path d="M0 430V382Q76 344 130 406Q160 364 211 408Q277 385 351 425Q416 380 516 400Q591 412 700 358V430" fill="#214f43"/>
-${tree(659,440,1.84)}${tree(703,421,2.21,'#173f37')}
-<rect width="200" height="430" fill="url(#fade)"/></svg>`}
+const original="<!doctype html><html lang=\"en-GB\"><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Cause & Effect \u2022 The neighbour effect<\/title>\n<style>\n*{box-sizing:border-box}body{margin:0;background:#faf9f3;color:#173e35;font:17px/1.6 system-ui,sans-serif}button,a,input{touch-action:manipulation}button,select{font:inherit;font-size:15px;font-weight:650;border:0;border-radius:12px;padding:12px 18px;background:#e8efe7;color:inherit;cursor:pointer}button:hover{filter:brightness(.94)}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #db842b;outline-offset:3px}a{color:#12664e}svg{display:block}header{background:#fffef9;border-bottom:1px solid #dedfd4}header>div,main,footer{width:min(1140px,92%);margin:auto}header>div,nav,.row,.brand,.xp,nav button,.primary{display:flex;align-items:center;gap:10px}header>div,.row{justify-content:space-between}header>div{min-height:80px}.brand{font: bold 26px Georgia;letter-spacing:-1px}nav button{background:none;color:#51655e}nav .on{color:#126149;background:#e3f1e7}.xp{background:#fff1be;border-radius:30px;padding:6px 16px;font-size:15px;font-weight:750}main{padding:30px 0 55px}.hero{position:relative;isolation:isolate;background:#e3f1e6;border-radius:26px;overflow:hidden;padding:42px 5%;margin-bottom:36px}.hero>svg{position:absolute;height:100%;width:64%;right:0;top:0;z-index:-1}.tag,small{font:bold 12px/1.5 ui-monospace,monospace;letter-spacing:1.55px;text-transform:uppercase;color:#33715c}h1,h2,h3,p{margin:0 0 16px}h1,h2{font: bold clamp(36px,4vw,53px)/1.06 Georgia,serif;letter-spacing:-1.7px}h1{font-size:clamp(56px,6vw,82px);letter-spacing:-3px;line-height:.97;margin:16px 0}i{color:#17775a}.hero p{max-width:43%;line-height:1.5;margin-bottom:23px}.primary{display:inline-flex;background:#145b46;color:white;justify-content:center;padding:14px 23px;gap:18px}.grid{display:grid;grid-template-columns:265px 1fr;gap:45px}aside{padding-top:12px}.track{background:#e3e6db;height:7px;border-radius:6px;margin:12px 0 22px;overflow:hidden}.track div{background:#259570;height:100%}.step{display:flex;align-items:center;gap:13px;background:none;width:100%;text-align:left;padding:11px 10px;color:#53675e}.step.on{background:#e0efe4;color:#145b46}.step span,.letter{flex:none;display:grid;place-items:center;border-radius:50%;width:32px;height:32px;background:#fff;border:1px solid #d6ded4;font-size:14px}.step.on span,.done span{background:#17674f;color:white}.panel{background:#fffefa;border:1px solid #dfe4d9;border-radius:22px;padding:clamp(20px,3.4vw,46px);min-width:0}.solo{max-width:790px;margin:15px auto}h2{font-size:clamp(30px,3.2vw,42px);margin:10px 0 18px}h3{font-size:20px;line-height:1.4;margin-top:25px}p{color:#405850}.box,.feedback,details{background:#eef4eb;padding:20px;border-radius:16px;margin:20px 0}.box p:last-child,.feedback p:last-child{margin:0}.choice{display:flex;gap:12px;align-items:center;text-align:left;width:100%;margin:9px 0;border:1px solid #d8ded4;background:white;font-size:16px}.choice.good,.good{background:#dbf3e1;border-color:#329463}.wrong{background:#ffe9db;border-color:#bc6937}.choice:disabled{opacity:1;color:inherit;cursor:default}.bar{height:20px;background:#218567;border-radius:5px}.bars{display:grid;grid-template-columns:auto 1fr auto;gap:10px 16px;align-items:center;font-size:15px}.muted,footer{font-size:14px;color:#586c62}.big{font:bold 36px Georgia;color:#13684e}input{width:100%;accent-color:#167052;margin:18px 0}summary{cursor:pointer;font-weight:bold}details p{margin:12px 0 0}.flip{width:100%;display:grid;align-content:space-between;min-height:320px;padding:30px 7%;margin:15px 0;background:#154d40;color:#fffdf3;font:26px/1.35 Georgia}.flip small{color:#bfe4cf}.flip.back{background:#e3f1e6;color:#153e35}.back small{color:#24634c}.wrap{flex-wrap:wrap}footer{padding:22px 0 38px;border-top:1px solid #ddd}footer button{padding:6px;background:none;text-decoration:underline}.chart{width:100%;max-height:270px}#lesson{scroll-margin-top:16px}.flow{text-align:center;color:#155640;font-weight:700}.flow b{display:block;color:#a85224}.tag{display:flex;gap:9px;align-items:center}.tag:before{content:'';width:23px;height:2px;background:currentColor}\n@media(min-width:741px){.hero:before{content:\"\";position:absolute;inset:0;background:linear-gradient(90deg,#e3f1e6 39%,transparent 60%);z-index:-1}.hero>svg{z-index:-2}}@media(max-width:900px){.grid{grid-template-columns:210px 1fr;gap:18px}nav button{padding:11px 9px}.hero>svg{width:57%}.hero p{max-width:48%}.step{font-size:14px}}\n@media(max-width:740px){header>div{flex-wrap:wrap;padding:13px 0 9px}.brand{font-size:23px}nav{order:3;width:100%;justify-content:space-between;gap:0}nav button{font-size:13px;gap:5px;padding:9px 7px}main{padding-top:16px}.hero{padding:26px 23px 0;margin-bottom:20px}.hero>svg{position:relative;width:120%;height:auto;margin:-5% -10% 0}.hero p{max-width:none;font-size:16px;margin-bottom:15px}h1{font-size:clamp(44px,11.6vw,66px);letter-spacing:-2px}.grid{display:block}.steps{position:relative;display:flex;overflow:auto;margin-bottom:12px}.step{white-space:nowrap;width:auto;padding:8px}.track{margin:8px 0}.panel{padding:20px 16px}.box,.feedback,details{padding:14px}.choice{padding:11px}.bars{gap:8px;font-size:13px}.flip{font-size:23px}.primary{padding:13px 16px}body{font-size:16px}.tag,small{font-size:11px}.xp{padding:6px 10px}}\n<\/style>\n<header><div><div class=\"brand\"><svg width=\"37\" height=\"37\" viewBox=\"0 0 40 40\"><path d=\"M8 29L19 9 32 29H8\" fill=\"none\" stroke=\"#155941\" stroke-width=\"3\"/><circle cx=\"8\" cy=\"29\" r=\"7\" fill=\"#16745a\"/><circle cx=\"20\" cy=\"9\" r=\"7\" fill=\"#ed975c\"/><circle cx=\"32\" cy=\"29\" r=\"7\" fill=\"#155941\"/><\/svg>Cause &amp; Effect<\/div><nav><\/nav><div class=\"xp\"><svg width=\"17\" height=\"21\" viewBox=\"0 0 18 22\"><path d=\"M11 1L2 13H8L7 21 16 8H10Z\" fill=\"#f5af26\" stroke=\"#976106\" stroke-linejoin=\"round\"/><\/svg><span id=\"points\"><\/span><\/div><\/div><\/header>\n<main><\/main><footer><div>Based on Andr\u00e9s Barrios Fern\u00e1ndez (2019), <a href=\"https://cep.lse.ac.uk/pubs/download/dp1653.pdf\" target=\"_blank\" rel=\"noopener\">Should I Stay or Should I Go? Neighbors\u2019 Effects on University Enrollment \u2197<\/a><\/div><div class=\"row wrap\"><span id=\"storage\">Progress saved in this browser.<\/span><button onclick=\"resetAll()\">Reset progress<\/button><\/div><\/footer>\n<script>\nconst $=s=>document.querySelector(s),key='cause-effect-neighbours-v1';\nlet state={wins:[],known:[],page:0,again:[]},mode=0,deck=[],round=[],score=0,miss=[],flipped=false;\nfunction unavailable(){$('#storage').textContent='Storage unavailable. Progress lasts for this session.'}\ntry{Object.assign(state,JSON.parse(localStorage.getItem(key)))}catch{unavailable()}\nfunction save(){try{localStorage.setItem(key,JSON.stringify(state))}catch{unavailable()}$('#points').textContent=(state.wins.length*10+state.known.length*5)+' XP'}\nfunction resetAll(){if(confirm('Clear all lesson, card and challenge progress?')){state={wins:[],known:[],page:0,again:[]};go(0)}}\nfunction icon(d){return '<svg width=\"19\" height=\"19\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linejoin=\"round\" stroke-linecap=\"round\" aria-hidden=\"true\"><path d=\"'+d+'\"/><\/svg>'}\nconst icons=['M12 6Q7 3 2 5V19Q7 17 12 20Q17 17 22 19V5Q17 3 12 6V20','M7 8H21V21H7ZM3 16V3H16','M6 3H18V9Q18 15 12 15Q6 15 6 9ZM6 5H2Q2 11 7 11M18 5H22Q22 11 17 11M12 15V20M7 21H17'];\nconst arrow=icon('M4 12H20M14 6L20 12L14 18');\nfunction tree(x,y,s,c='#20634f'){return `<g transform=\"translate(${x} ${y}) scale(${s})\"><ellipse cy=\"-40\" rx=\"18\" ry=\"40\" fill=\"${c}\"/><path d=\"M0 0V-57M0 -27L-10 -41M0 -38L8 -49\" stroke=\"#153f3b\" stroke-width=\"2\" fill=\"none\"/><\/g>`}\nfunction house(x,y,s,wall,roof){return `<g transform=\"translate(${x} ${y}) scale(${s})\"><path fill=\"${wall}\" d=\"M0 0V-62L39 -93 80 -62H137V0Z\"/><path fill=\"#153c3e\" opacity=\".23\" d=\"M79 0V-62H137V0\"/><path fill=\"${roof}\" d=\"M38 -99H106L147 -59H78Z\"/><path fill=\"none\" stroke=\"#173d40\" stroke-width=\"5\" d=\"M-6 -57L38 -97 79 -58H145\"/><path fill=\"#17484a\" d=\"M34 0V-36H51V0M11 -40H25V-20H11ZM58 -40H71V-20H58ZM91 -42H105V-21H91ZM116 -42H129V-21H116ZM32 -65H46V-51H32Z\"/><path stroke=\"#fbe5a7\" d=\"M11 -31H25M58 -31H71M91 -32H105M116 -32H129M39 -65V-51\"/><\/g>`}\n\nfunction scene(){return `<svg viewBox=\"0 0 700 430\" preserveAspectRatio=\"xMaxYMax slice\" aria-hidden=\"true\"><defs><linearGradient id=\"fade\"><stop stop-color=\"#e3f1e6\"/><stop offset=\"1\" stop-color=\"#e3f1e6\" stop-opacity=\"0\"/><\/linearGradient><\/defs>\n<circle cx=\"478\" cy=\"110\" r=\"75\" fill=\"#ffca66\"/><path fill=\"#fffdf1\" d=\"M100 112q10 -16 38 -13q26 -40 64 -2q30 -8 48 15ZM508 75q20 -16 40 -11q20 -32 52 -6q29 -8 45 17Z\"/>\n<path fill=\"#a9cec4\" d=\"M0 280L155 149 203 167 332 50 370 86 385 82 491 174 594 100 700 182V430H0\"/>\n<path fill=\"#fffdf4\" d=\"M253 122L332 50 370 86 385 82 436 127 382 104 392 123 338 83 317 119 318 95 280 126 292 102Z\"/>\n<path fill=\"#7aaea4\" d=\"M332 50L270 178 376 130 460 196 522 162 624 87 700 146V377H0V290L176 177 221 203Z\" opacity=\".65\"/>\n<path fill=\"#fffdf4\" d=\"M570 127L624 87 675 127 630 110 636 124 611 109Z\"/>\n<path fill=\"#5c9782\" d=\"M0 261Q118 173 254 231T535 205Q640 157 700 191V430H0\"/>\n<path fill=\"#356f61\" d=\"M0 351Q110 220 293 266Q402 288 488 248Q588 203 700 221V430H0\"/>\n<g stroke=\"#244b45\" stroke-width=\"2\" fill=\"none\"><path d=\"M223 67q11 -3 16 6q3 -9 15 -10M264 43q8 -2 12 5q4 -7 11 -7M414 55q9 -1 13 6q4 -8 13 -7\"/><\/g>\n${tree(414,262,1.1)}${tree(668,268,1.55)}${tree(640,264,1.1,'#63955c')}\n<g transform=\"translate(442 247)\"><rect x=\"0\" y=\"-66\" width=\"176\" height=\"66\" fill=\"#f6d79b\"/><path d=\"M-7 -65L10 -83H165L184 -65Z\" fill=\"#ab503d\"/><path d=\"M66 -90V-115Q88 -155 110 -115V-90\" fill=\"#276159\"/><path stroke=\"#1e4944\" stroke-width=\"2\" d=\"M88 -130V-158\"/><path fill=\"#d76845\" d=\"M89 -158l24 6 -24 7\"/><path fill=\"#ffedc4\" d=\"M61 -80V-113H115V-80\"/><circle cx=\"88\" cy=\"-99\" r=\"9\" fill=\"#25544a\"/><path d=\"M88 -106V-99L94 -96\" fill=\"none\" stroke=\"white\" stroke-width=\"2\"/>\n${Array.from({length:10},(_,i)=>'<path fill=\"#304f46\" d=\"M'+(7+17*i)+' -52h9v18h-9zm0 25h9v18h-9z\"/>').join('')}\n<path d=\"M39 0V-65H137V0\" fill=\"#c38761\"/><path d=\"M33 -63L88 -92 143 -63Z\" fill=\"#fff4d0\" stroke=\"#634637\" stroke-width=\"3\"/><path stroke=\"#ffe9bb\" stroke-width=\"10\" d=\"M49 -61V0M69 -61V0M107 -61V0M127 -61V0\"/><path d=\"M80 0V-29Q88 -44 96 -29V0\" fill=\"#244944\"/><\/g>\n<path fill=\"#94b866\" d=\"M0 303Q175 251 350 263T700 235V430H0\"/>\n<path fill=\"#f9dc9a\" d=\"M518 246Q601 259 466 281T584 327L627 301Q417 293 530 275T538 246Z\"/>\n${tree(369,302,1.4,'#387354')}${tree(395,303,.95,'#709c50')}${house(198,310,.86,'#f9d283','#b4513d')}${house(308,328,.62,'#ffefd4','#355652')}${tree(172,351,1.55)}${tree(597,321,1.3)}\n<path d=\"M0 330Q144 282 347 321T700 295V430H0\" fill=\"#4f8852\"/>\n${house(407,392,1.24,'#fce3ac','#ce6542')}${house(593,366,1.15,'#eca15f','#8e4836')}${tree(574,387,1.6,'#2d7358')}${tree(377,401,1.7,'#8eaa46')}${house(159,424,1.45,'#f5b261','#274c4a')}${tree(128,427,1.45,'#3b795d')}\n<path d=\"M0 430V382Q76 344 130 406Q160 364 211 408Q277 385 351 425Q416 380 516 400Q591 412 700 358V430\" fill=\"#214f43\"/>\n${tree(659,440,1.84)}${tree(703,421,2.21,'#173f37')}\n<rect width=\"200\" height=\"430\" fill=\"url(#fade)\"/><\/svg>`}\nconst lessons=[\n['The puzzle','Would you follow your neighbour?',`<p>Picture two students living next door to each other in Chile. Sof\u00eda leaves for university. A year later, Mateo follows. Did seeing Sof\u00eda go make a difference?<\/p>\n<div class=\"box\"><small>Imaginary data \u00b7 younger students enrolling<\/small><div class=\"bars\" style=\"margin-top:14px\">Neighbour went<div class=\"bar\" style=\"width:60%\"><\/div><b>60%<\/b>Neighbour stayed<div class=\"bar\" style=\"width:30%;background:#e29b52\"><\/div><b>30%<\/b><\/div><\/div>`,\n'What can you conclude from these figures?',['Sof\u00eda going caused a 30 percentage point increase.','There\u2019s a 30 percentage point gap. We still need to explain it.','There\u2019s no relationship.'],1,\n'The gap is real in this example. A good local school could encourage both students to enrol independently. It\u2019s a <b>confounder<\/b>, a common cause of the exposure and the outcome. Even a model that predicts Mateo\u2019s choice perfectly could get the effect of changing Sof\u00eda\u2019s choice wrong.',\n'<div class=\"box flow\">School quality<br>\u2199 &nbsp; &nbsp; &nbsp; \u2198<br>Sof\u00eda enrols &nbsp; \u00b7 &nbsp; Mateo enrols<\/div>'],\n['Two worlds','What would Mateo have done?',`<p>Imagine replaying the year with the same Mateo, family and school. Only Sof\u00eda\u2019s decision changes. In the real world, both students enrol.<\/p><div class=\"box\"><b>World A \u00b7 Sof\u00eda goes<\/b><p>Mateo goes. Y(1) = 1<\/p><b>World B \u00b7 Sof\u00eda stays<\/b><p>Try both possibilities for Mateo\u2019s missing outcome.<\/p><div class=\"row wrap\"><button onclick=\"world(1)\">Mateo goes<\/button><button onclick=\"world(0)\">Mateo stays<\/button><\/div><p id=\"world\" aria-live=\"polite\"><\/p><\/div>`,\n'Which version of World B actually happened?',['Mateo stayed.','Mateo went.','Neither. We only observe World A.'],2,\n'The unobserved alternative is the <b>counterfactual<\/b>. The individual effect is Y(1) \u2212 Y(0). We never see both for Mateo in the same year. A credible comparison can help estimate an average effect across many students.',''],\n['The cut-off','What changes at 475?',`<p>In the study, Chile\u2019s loan rules used an admissions test cut-off. Think of two otherwise eligible students scoring 474 and 476. Their academic ability is probably similar, yet only one clears the score requirement.<\/p>\n<div class=\"box\"><small>Illustration \u00b7 older student enrolment<\/small><svg class=\"chart\" viewBox=\"0 0 340 180\" role=\"img\" aria-label=\"Enrolment rises gradually with score and jumps from 18 to 36 percent at 475\"><path d=\"M39 10V145H325M39 95H325M39 45H325\" stroke=\"#bdcfc3\" fill=\"none\"/><g font-size=\"12\" fill=\"#385c4f\"><text x=\"6\" y=\"99\">20%<\/text><text x=\"6\" y=\"49\">40%<\/text><text x=\"30\" y=\"164\">465<\/text><text x=\"168\" y=\"164\">475<\/text><text x=\"310\" y=\"164\">485<\/text><\/g><path d=\"M180 12V145\" stroke=\"#bf652c\" stroke-dasharray=\"4 4\"/><path d=\"M40 125L180 100M180 55L320 30\" stroke=\"#196c53\" stroke-width=\"4\"/><circle id=\"dot\" r=\"7\" fill=\"#ffb54c\" stroke=\"#713d1d\" stroke-width=\"2\"/><\/svg><label for=\"psu\">Move Sof\u00eda\u2019s score \u00b7 <b id=\"mark\"><\/b><\/label><input id=\"psu\" type=\"range\" min=\"465\" max=\"485\" value=\"474\" oninput=\"plot()\"><div id=\"loan\" aria-live=\"polite\"><\/div><\/div>`,\n'Why compare students very close to 475?',['They\u2019re likely to be similar except for eligibility.','They all get identical scores.','Everyone above the cut-off enrols.'],0,\n'This is <b>regression discontinuity (RD)<\/b>. Follow the trend on each side to the cut-off and measure the vertical jump. The assumption is that without the rule, average outcomes would change smoothly there. Precise sorting or another policy starting at 475 could spoil the comparison.',\n'<p>It\u2019s <b>fuzzy<\/b> because eligibility changes the chance of attending. Some students go without the loan and others stay home even when eligible. In a sharp design, the cut-off would determine treatment completely.<\/p>'],\n['The instrument','Whose score matters?',`<p>Keep your eye on Mateo. The researcher looks at his enrolment using <b>Sof\u00eda\u2019s<\/b> exam score from the previous year. Her score has no role in calculating his loan eligibility.<\/p><div class=\"box flow\">Z \u00b7 Sof\u00eda clears the loan threshold<b>\u2193<\/b>T \u00b7 Sof\u00eda attends university<b>\u2193<\/b>Y \u00b7 Mateo attends a year later<\/div><p>The threshold gives Sof\u00eda an external nudge. We can use that nudge as an <b>instrument<\/b> to study the effect of her attendance.<\/p>`,\n'Who tells us about the effect of the nudge?',['Students who would go either way.','Students who go only when eligible.','Students who would stay home either way.'],1,\n'The middle group are called <b>compliers<\/b>. Their attendance changes when eligibility changes. We can estimate their share near the threshold under the design assumptions, even though we cannot identify individual compliers.',\n'<p>The change in Sof\u00eda\u2019s probability of going is the <b>first stage<\/b>. The change in Mateo\u2019s probability at that same cut-off is the <b>reduced form<\/b>.<\/p>'],\n\n['The 11-point effect','Why divide the two jumps?',`<p>Imagine 1,000 comparable pairs. Using the paper\u2019s rounded estimates, eligibility generates about 180 extra older enrolments and 20 extra younger enrolments. Only some older students changed their decision, so we scale the smaller jump by the share who switched.<\/p>\n<div class=\"box\"><small>Wald ratio \u00b7 simulated pairs<\/small><br><label for=\"first\">Older student jump <b id=\"f\"><\/b><\/label><input id=\"first\" type=\"range\" min=\"0\" max=\"40\" value=\"18\" oninput=\"ratio()\"><label for=\"reduced\">Younger student jump <b id=\"r\"><\/b><\/label><input id=\"reduced\" type=\"range\" min=\"0\" max=\"8\" value=\"2\" oninput=\"ratio()\"><div id=\"answer\" aria-live=\"polite\"><\/div><button onclick=\"$('#first').value=18;$('#reduced').value=2;ratio()\">Restore study estimates<\/button><\/div><p>Try halving the older jump while keeping the younger jump fixed. Then move the older jump to zero.<\/p>`,\n'What does the original 2 percentage point jump measure?',['The effect of Sof\u00eda\u2019s eligibility on younger neighbours\u2019 enrolment.','The effect of Sof\u00eda attending on Mateo.','The effect of Mateo\u2019s own loan.'],0,\n'Eligibility moves younger enrolment by about 2 points. Scaling by the 18-point first stage gives 2 \u00f7 18 \u2248 0.111, or <b>11.1 percentage points<\/b>. For scale, a hypothetical 30% chance would become 41.1%.',\n'<details><summary>Who does this estimate apply to?<\/summary><p>The <b>local average treatment effect (LATE)<\/b> applies to younger neighbours of older students near the threshold whose enrolment changes because of eligibility. Generalising to everyone requires further evidence.<\/p><\/details><details><summary>How does this relate to two-stage least squares?<\/summary><p>First, model older attendance using eligibility and score trends on either side. Then use the predicted attendance with the same controls to model younger enrolment. With a single instrument and matching specifications, the instrumental variable estimate is the ratio of the two jumps. The paper also reports robust RD estimates. See Figure 2 and Table 2.<\/p><\/details>'],\n['Break the argument','Can you find a shortcut?',`<p>Suppose Sof\u00eda qualifies, tells Mateo about funding, then stays home. Mateo enrols because he learned how to pay for university.<\/p><div class=\"box flow\">Eligibility \u2192 Funding advice \u2192 Mateo enrols<b>Sof\u00eda never attended.<\/b><\/div>`,'Which assumption is under threat?',['Relevance','Monotonicity','Exclusion restriction'],2,\n'There\u2019s a route from eligibility to Mateo that bypasses Sof\u00eda\u2019s attendance. If he learns about funding only because she went, that could be part of the effect we want to measure.',\n`<h3>Five checks for a causal claim<\/h3>`+['Relevance|Does the rule change older attendance? A tiny first stage makes the ratio unstable.','Continuity|Would potential outcomes vary smoothly at 475? Check for other policies starting there.','No precise sorting|Can students engineer a score just above 475? Look for bunching and sudden changes in background characteristics. The paper checks both.','Exclusion|Could eligibility influence the younger student even if the older one stays home? This assumption cannot be proven by the score plot.','Monotonicity|Assume nobody who would have attended without eligibility stays home because they qualify.'].map(a=>'<details><summary>'+a.split('|')[0]+'<\/summary><p>'+a.split('|')[1]+'<\/p><\/details>').join('')+'<p>The study found stronger effects where university exposure was low. Applications increased, with little evidence of improved academic performance. Those patterns suggest a possible explanation, without establishing exactly what neighbours said to each other.<\/p>'],\n['Try a new case','Would a better rate keep savers?',`<p>A fictional bank automatically changes the interest rate at \u00a350,000. Customers on the higher rate stay longer. You want to estimate the effect of the rate on retention.<\/p><div class=\"box row\"><div>\u00a349,999<div class=\"big\">3.5%<\/div><\/div><div>\u00a350,000<div class=\"big\">4.5%<\/div><\/div><\/div><p>Comparing close balances sounds promising. But customers can top up before the bank measures their balance.<\/p>`,\n'What should you investigate first?',['Whether a bigger prediction model improves accuracy.','Whether customers cluster above \u00a350,000 or unlock other perks there.','Whether all high-balance customers stay longer.'],1,\n'Committed savers might deliberately top up. If the people just above the threshold are systematically different, their higher retention could reflect that selection. Another benefit starting there would also make the rate effect hard to isolate.',\n'<h3>Your five questions for the next paper<\/h3><ol><li>What changes?<\/li><li>Whose outcome do I measure?<\/li><li>What else could explain the pattern?<\/li><li>Where do I get a credible comparison?<\/li><li>What would break it?<\/li><\/ol>']\n];\nfunction world(v){$('#world').innerHTML='<br>Effect = 1 \u2212 '+v+' = '+(1-v)+'. '+(v?'He would have gone anyway.':'In this imagined world, Sof\u00eda going changes his decision.')}\nfunction plot(){let x=+$('#psu').value,y=18+x-475+(x>=475?18:0);$('#dot').setAttribute('cx',180+14*(x-475));$('#dot').setAttribute('cy',145-2.5*y);$('#mark').textContent=x;$('#loan').textContent=(x>=475?'Meets':'Below')+' the score requirement \u00b7 '+y+'% illustrative chance of enrolment.'}\nfunction ratio(){let a=+$('#first').value,b=+$('#reduced').value;$('#f').textContent=a+' points';$('#r').textContent=b+' points';$('#answer').innerHTML='<div class=\"big\">'+(a?b+' \u00f7 '+a+' \u2248 '+(100*b/a).toFixed(1)+' pp':'Undefined')+'<\/div><p>'+(a?b>a?'Over 100 percentage points is impossible as a true effect on a binary outcome. Check assumptions and estimation noise.':10*b+' extra younger enrolments per '+10*a+' extra older enrolments. pp means percentage points.':'No change in older attendance means no leverage to estimate its effect.')+'<\/p>'}\nconst cards=[\n['Counterfactual','Mateo enrolled after Sof\u00eda went. What outcome is missing?','Whether Mateo would have enrolled had Sof\u00eda stayed home.'],\n['Confounding','A school encourages both neighbours to enrol. Why does this matter?','School quality is a common cause. The two decisions could move together even without peer influence.'],\n['Prediction','Why can a perfect enrolment forecast miss the causal effect?','It can exploit shared background without telling us what changes if we intervene.'],\n['Regression discontinuity','Why focus on 474 and 476?','The rule changes sharply while we expect other determinants to change smoothly.'],\n['Fuzzy RD','Why is this a fuzzy design?','The score changes the probability of attendance. It doesn\u2019t decide who attends.'],\n['Instrument','Name Z, T and Y from memory.','Z is older loan eligibility at the threshold. T is older attendance. Y is younger attendance a year later.'],\n['First stage','Which jump goes in the denominator?','The jump in older attendance at the threshold, about 18 percentage points.'],\n['Reduced form','Which jump goes on top?','The jump in younger attendance at the older student\u2019s cut-off, about 2 points.'],\n['Wald ratio','Why is 2 divided by 18?','We scale the younger response by the share of older students whose behaviour changed. The result is about 11.1 percentage points.'],\n['LATE','Whose effect does the ratio estimate?','The effect on younger neighbours of older students near the cut-off who enrol because they qualify.'],\n['Exclusion','What if Sof\u00eda shares funding advice and stays home?','Eligibility could change Mateo\u2019s decision without changing Sof\u00eda\u2019s attendance. That bypass threatens exclusion.'],\n['Monotonicity','Who would be a defier here?','Someone who would enrol without eligibility but would stay home if eligible. Monotonicity rules this out.'],\n['Sorting','Why worry about customers topping up to \u00a350,000?','They may be especially committed savers. Comparing either side could mix motivation with the rate effect.'],\n['Continuity','What should be smooth at the cut-off?','Average potential outcomes in the absence of a change in treatment. A second policy jumping there is a warning.'],\n['Relevance','What happens if the first stage is zero?','The instrument does not move attendance at the threshold. We cannot divide by zero to identify the effect.']\n];\nconst quiz=[\n['An area gets a better school. Both neighbours enrol. What role could the school play?',['Instrument','Confounder','Counterfactual'],1,'A common cause can explain both decisions.'],\n['The older jump is 20 points. The younger jump is 3. What is the implied local effect?',['15 percentage points','17 percentage points','3 percentage points'],0,'3 \u00f7 20 = 0.15. On a probability scale that is 15 percentage points.'],\n['A student attends whether or not they qualify. Who are they?',['Complier','Defier','Always-taker'],2,'Their attendance stays at one under either eligibility status.'],\n['A university publishes loan advice to younger neighbours only when an older student qualifies. What is threatened?',['Monotonicity','Exclusion','Relevance'],1,'Advice can affect younger attendance directly, even if the older student stays home.'],\n['The cut-off jumps older attendance by zero. Can you calculate the attendance effect?',['Yes, it must be zero.','Yes, use the younger jump alone.','No. The instrument has no first stage.'],2,'Without a shift in treatment, we cannot use the threshold to estimate its effect.'],\n['At \u00a350,000 the bank adds both a higher rate and free insurance. What can a credible jump capture?',['The package of benefits','The interest rate alone','Insurance alone'],0,'The two benefits move together. Separating them needs additional variation.'],\n['Who is the 11-point estimate most relevant to?',['Every student in Chile','Younger neighbours of compliers near 475','Only students who always attend'],1,'Local refers to the cut-off and the students whose choice responds to eligibility.'],\n['In a new scheme, everyone above the cut-off gets mentoring and nobody below does. Which design fits mentoring receipt?',['Sharp RD','Fuzzy RD','Randomised trial'],0,'The rule determines mentoring receipt exactly.'],\n['A test lets students pay for one extra mark. Scores pile up just above 475. What worries you?',['Small sample size','A missing outcome','Sorting around the threshold'],2,'Students able to pay may differ in ways that also influence attendance.'],\n['You predict 80% retention for a saver with a bonus. What else do you need for a causal effect?',['A credible estimate of retention without the bonus for comparable savers','More decimal places','The model\u2019s feature importance'],0,'The missing comparison is what would happen without the offer.']\n];\n\nfunction indices(arr){return arr.map((_,i)=>i)}\nfunction shuffle(a){for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}\nfunction go(m){mode=m;save();$('nav').innerHTML=['Learn','Flashcards','Challenge'].map((t,i)=>`<button onclick=\"go(${i})\" class=\"${i===m?'on':''}\" aria-pressed=\"${i===m}\">${icon(icons[i])}${t}<\/button>`).join('');window.scrollTo(0,0);\nif(!m){$('main').innerHTML=`<section class=\"hero\"><div class=\"tag\">Causal inference \u00b7 Case 01<\/div><h1>The neighbour<br><i>effect<\/i><\/h1><p>If your neighbour goes to university, are you more likely to go too? Explore a real study from Chile, one decision at a time.<\/p><button class=\"primary\" onclick=\"lesson(state.page)\">${state.wins.filter(x=>x[0]=='l').length===7?'Review lesson':state.page||state.wins.includes('l0')?'Continue lesson':'Start lesson'} ${arrow}<\/button>${scene()}<\/section><div id=\"lesson\" class=\"grid\"><aside><\/aside><article class=\"panel\"><\/article><\/div>`;lesson(state.page,false)}else{$('main').innerHTML='<article class=\"solo panel\"><\/article>';if(m===1)startDeck();else startQuiz()}}\nfunction path(){let n=state.wins.filter(x=>x[0]=='l').length;$('aside').innerHTML=`<div class=\"row\"><small>Lesson path<\/small><b>${n} / 7<\/b><\/div><div class=\"track\"><div style=\"width:${100*n/7}%\"><\/div><\/div><div class=\"steps\">${lessons.map((l,i)=>`<button onclick=\"lesson(${i})\" class=\"step ${state.page===i?'on':''} ${state.wins.includes('l'+i)?'done':''}\"><span>${state.wins.includes('l'+i)?'\u2713':i+1}<\/span>${l[0]}<\/button>`).join('')}<\/div>`;let e=$('.step.on');$('.steps').scrollLeft=e.offsetLeft-5}\nfunction lesson(i,scroll=true){state.page=i;save();path();let l=lessons[i];$('article').innerHTML='<small>Lesson 0'+(i+1)+' / 07<\/small><h2>'+l[1]+'<\/h2>'+l[2]+'<h3>'+l[3]+'<\/h3>'+choices(l[4]);if(i===2)plot();if(i===4)ratio();if(scroll)$('#lesson').scrollIntoView()}\nfunction choices(a){return a.map((t,i)=>`<button class=\"choice\" onclick=\"pick(${i})\"><span class=\"letter\">${'ABC'[i]}<\/span>${t}<\/button>`).join('')+'<div id=\"reply\" aria-live=\"polite\"><\/div>'}\nfunction pick(i){let j=mode?round[0]:state.page,l=mode?quiz[j]:lessons[j],right=l[mode?2:5],ok=i===right,id=(mode?'q':'l')+j,newWin=!state.wins.includes(id);\nif(ok&&newWin)state.wins.push(id);if(mode){if(ok)score++;else miss.push(j)}else path();save();\ndocument.querySelectorAll('.choice').forEach((b,k)=>{b.disabled=true;if(k===right)b.classList.add('good');else if(i===k)b.classList.add('wrong')});\n$('#reply').innerHTML=`<div class=\"feedback ${ok?'good':'wrong'}\"><b>${ok?'Correct'+(newWin?' \u00b7 +10 XP':''):'Answer '+ 'ABC'[right]+' \u00b7 '+(mode?'Back for review':'Try it again below')}<\/b><p>${l[mode?3:6]}<\/p><\/div>${mode?'':l[7]}<div class=\"row wrap\">${!mode&&!ok?'<button onclick=\"lesson(state.page)\">Try again<\/button>':''}<button class=\"primary\" onclick=\"${mode?'nextQ()':j===6?'go(1)':'lesson(state.page+1)'}\">${mode?round.length===1?'See results':'Next question':j===6?'Practise cards':'Next lesson'} ${arrow}<\/button><\/div>`;\nif($('#reply').getBoundingClientRect().bottom>innerHeight)$('#reply').scrollIntoView({block:'center'})}\nfunction startDeck(type=0){deck=indices(cards).filter(i=>type===1?state.again.includes(i):type===2||!state.known.includes(i));if(type===2)shuffle(deck);else deck.sort((a,b)=>Number(state.again.includes(b))-Number(state.again.includes(a)));card()}\nfunction card(){flipped=false;$('article').innerHTML=`<small>Active recall \u00b7 ${state.known.length} / ${cards.length} known<\/small><h2>Flashcards<\/h2><div class=\"row wrap\"><button onclick=\"startDeck()\">To learn (${cards.length-state.known.length})<\/button><button onclick=\"startDeck(1)\">Revisit (${state.again.length})<\/button><button onclick=\"startDeck(2)\">Shuffle all<\/button><\/div><div id=\"face\"><\/div>`;if(!deck.length){$('#face').innerHTML='<h3>Nothing left in this deck.<\/h3><p>Shuffle all cards for another pass, or test yourself.<\/p><button class=\"primary\" onclick=\"go(2)\">Take the challenge \u2192<\/button>';return}face()}\nfunction face(){let c=cards[deck[0]];$('#face').innerHTML=`<button class=\"flip ${flipped?'back':''}\" onclick=\"flipped=!flipped;face();$('.flip').focus({preventScroll:true})\"><small>${flipped?c[0]:deck.length+' remaining'}<\/small>${c[flipped?2:1]}<small>${flipped?'Show question':'Think first \u00b7 Tap to reveal'}<\/small><\/button>${flipped?'<div class=\"row\"><button onclick=\"grade(false)\">Again<\/button><button class=\"primary\" onclick=\"grade(true)\">Got it \u2713<\/button><\/div>':'<p class=\"muted\">Recall the answer aloud. Cards marked Again return after up to three others. Each known card counts for 5 XP.<\/p>'}`}\nfunction grade(ok){let n=deck.shift();for(let k of ['again','known'])state[k]=state[k].filter(a=>a!==n);state[ok?'known':'again'].push(n);if(!ok)deck.splice(3,0,n);save();card()}\nlet total;\nfunction startQuiz(retry=false){round=shuffle(retry?[...miss]:indices(quiz));total=round.length;score=0;miss=[];question()}\nfunction nextQ(){round.shift();question()}\nfunction question(){window.scrollTo(0,0);let q=quiz[round[0]];$('article').innerHTML=q?`<div class=\"row\"><small>Challenge \u00b7 ${total-round.length+1} / ${total}<\/small><b>${score} correct<\/b><\/div><div class=\"track\"><div style=\"width:${100*(total-round.length)/total}%\"><\/div><\/div><h2>${q[0]}<\/h2>${choices(q[1])}<p class=\"muted\">Earn 10 XP the first time you solve each question.<\/p>`:`<small>Round complete<\/small><h2>${score} / ${total} correct<\/h2><p>${miss.length?'Try the missed questions again. Explain the answer before choosing.':'All clear. Try explaining the two jumps to a friend without using any statistical terms.'}<\/p><div class=\"row wrap\">${miss.length?'<button class=\"primary\" onclick=\"startQuiz(true)\">Retry missed ('+miss.length+')<\/button>':''}<button onclick=\"startQuiz()\">New round<\/button><button onclick=\"go(1)\">Flashcards<\/button><\/div>`}\ngo(0)\n<\/script><\/html>\n", roadmap=[
+  [
+    "Learning to think causally",
+    [
+      "What does it mean for something to cause something else?",
+      "Why humans naturally search for causes",
+      "Why two things happening together can be misleading",
+      "Correlation versus causation",
+      "Cause versus coincidence",
+      "Prediction versus explanation versus intervention",
+      "Why accurate predictions can produce poor decisions",
+      "The difference between observing the world and changing it",
+      "What would have happened otherwise?",
+      "Why we cannot directly observe both possible realities",
+      "The fundamental problem of causal inference",
+      "What causal inference can and cannot establish"
+    ]
+  ],
+  [
+    "The statistical foundations",
+    [
+      "Variables and observations",
+      "Populations and samples",
+      "Distributions",
+      "Mean, median and variance",
+      "Probability",
+      "Conditional probability",
+      "Independence",
+      "Conditional independence",
+      "Expected values",
+      "Covariance",
+      "Correlation",
+      "Regression",
+      "Sampling variation",
+      "Standard errors",
+      "Confidence intervals",
+      "Hypothesis testing",
+      "P-values",
+      "Statistical power",
+      "Effect sizes",
+      "Statistical versus practical significance",
+      "Bias and variance",
+      "Selection bias",
+      "Missing data",
+      "Simpson's paradox",
+      "Basic calculus and linear algebra where required"
+    ]
+  ],
+  [
+    "The vocabulary of causality",
+    [
+      "Treatment",
+      "Exposure",
+      "Intervention",
+      "Outcome",
+      "Unit",
+      "Population",
+      "Covariate",
+      "Control group",
+      "Confounder",
+      "Mediator",
+      "Collider",
+      "Moderator",
+      "Effect modifier",
+      "Instrument",
+      "Assignment mechanism",
+      "Counterfactual",
+      "Potential outcome",
+      "Estimand",
+      "Estimator",
+      "Estimate",
+      "Identification",
+      "Estimation",
+      "Inference",
+      "Association",
+      "Causal effect",
+      "Direct effect",
+      "Indirect effect",
+      "Total effect",
+      "Spillover effect",
+      "Interference",
+      "Endogeneity",
+      "Exogeneity"
+    ]
+  ],
+  [
+    "Potential outcomes",
+    [
+      "The Rubin causal model",
+      "Potential outcomes",
+      "Individual treatment effects",
+      "Average treatment effect (ATE)",
+      "Average treatment effect on the treated (ATT)",
+      "Average treatment effect on the untreated (ATU)",
+      "Conditional average treatment effect (CATE)",
+      "Local average treatment effect (LATE)",
+      "Consistency",
+      "Exchangeability",
+      "Conditional exchangeability",
+      "Positivity",
+      "Overlap",
+      "SUTVA",
+      "Treatment versions",
+      "Interference"
+    ]
+  ],
+  [
+    "Causal graphs",
+    [
+      "Nodes and edges",
+      "Parents and children",
+      "Ancestors and descendants",
+      "Chains",
+      "Forks",
+      "Colliders",
+      "Open and closed paths",
+      "Conditioning",
+      "D-separation",
+      "Back-door paths",
+      "Back-door criterion",
+      "Front-door criterion",
+      "Adjustment sets",
+      "Minimal sufficient adjustment sets",
+      "Overadjustment",
+      "Collider bias",
+      "M-bias",
+      "Selection mechanisms",
+      "Structural causal models",
+      "The do-operator",
+      "Do-calculus",
+      "Identification through graphical criteria"
+    ]
+  ],
+  [
+    "Experiments",
+    [
+      "Randomised controlled trials",
+      "A/B testing",
+      "Randomisation",
+      "Treatment allocation",
+      "Blocking and stratification",
+      "Placebo effects",
+      "Blinding",
+      "Non-compliance",
+      "Attrition",
+      "Intention-to-treat",
+      "Per-protocol analysis",
+      "Treatment crossover",
+      "Cluster randomisation",
+      "Sample size",
+      "Minimum detectable effects",
+      "Sequential testing",
+      "Multiple comparisons",
+      "External validity",
+      "Ethical limitations"
+    ]
+  ],
+  [
+    "Observational causal inference",
+    [
+      "Covariate adjustment",
+      "Outcome regression",
+      "Standardisation",
+      "G-computation",
+      "Matching",
+      "Propensity scores",
+      "Propensity score matching",
+      "Inverse probability weighting",
+      "Stabilised weights",
+      "Overlap weighting",
+      "Doubly robust estimation",
+      "Augmented inverse probability weighting",
+      "Targeted maximum likelihood estimation",
+      "Balance diagnostics",
+      "Common support",
+      "Unmeasured confounding",
+      "Sensitivity analysis"
+    ]
+  ],
+  [
+    "Natural and quasi-experiments",
+    [
+      "Instrumental variables",
+      "Wald estimator",
+      "Two-stage least squares",
+      "Weak instruments",
+      "Compliers, always-takers, never-takers and defiers",
+      "Regression discontinuity",
+      "Sharp and fuzzy regression discontinuity",
+      "Bandwidth selection",
+      "Manipulation tests",
+      "Difference-in-differences",
+      "Parallel trends",
+      "Event studies",
+      "Staggered treatment adoption",
+      "Problems with conventional two-way fixed effects",
+      "Synthetic controls",
+      "Interrupted time series",
+      "Natural experiments"
+    ]
+  ],
+  [
+    "Causal machine learning",
+    [
+      "The difference between predictive and causal machine learning",
+      "Nuisance functions",
+      "Treatment effect heterogeneity",
+      "Uplift modelling",
+      "S-learners",
+      "T-learners",
+      "X-learners",
+      "R-learners",
+      "DR-learners",
+      "Causal trees",
+      "Causal forests",
+      "Generalised random forests",
+      "Double/debiased machine learning",
+      "Cross-fitting",
+      "Neyman orthogonality",
+      "Representation learning",
+      "Policy learning",
+      "Off-policy evaluation",
+      "Treatment allocation",
+      "Causal discovery"
+    ]
+  ],
+  [
+    "Advanced causal inference",
+    [
+      "Mediation analysis",
+      "Natural and controlled direct effects",
+      "Path-specific effects",
+      "Time-varying treatments",
+      "Time-varying confounding",
+      "Treatment-confounder feedback",
+      "Marginal structural models",
+      "The longitudinal g-formula",
+      "Structural nested models",
+      "G-estimation",
+      "Dynamic treatment regimes",
+      "Target trial emulation",
+      "Survival analysis and causal inference",
+      "Competing risks",
+      "Informative censoring",
+      "Network interference",
+      "Spatial spillovers",
+      "Transportability",
+      "Generalisability",
+      "Partial identification",
+      "Bounds",
+      "Measurement error",
+      "Negative controls",
+      "Bayesian causal inference",
+      "Proximal causal inference",
+      "Semiparametric efficiency",
+      "Influence functions",
+      "Causal discovery assumptions",
+      "Causal representation learning",
+      "Contemporary research challenges"
+    ]
+  ]
+];
+// Each record is story, prediction, explanation, lab, four deeper readings, transfer and review.
 const lessons=[
-['The puzzle','Would you follow your neighbour?',`<p>Picture two students living next door to each other in Chile. Sofía leaves for university. A year later, Mateo follows. Did seeing Sofía go make a difference?</p>
-<div class="box"><small>Imaginary data · younger students enrolling</small><div class="bars" style="margin-top:14px">Neighbour went<div class="bar" style="width:60%"></div><b>60%</b>Neighbour stayed<div class="bar" style="width:30%;background:#e29b52"></div><b>30%</b></div></div>`,
-'What can you conclude from these figures?',['Sofía going caused a 30 percentage point increase.','There’s a 30 percentage point gap. We still need to explain it.','There’s no relationship.'],1,
-'The gap is real in this example. A good local school could encourage both students to enrol independently. It’s a <b>confounder</b>, a common cause of the exposure and the outcome. Even a model that predicts Mateo’s choice perfectly could get the effect of changing Sofía’s choice wrong.',
-'<div class="box flow">School quality<br>↙ &nbsp; &nbsp; &nbsp; ↘<br>Sofía enrols &nbsp; · &nbsp; Mateo enrols</div>'],
-['Two worlds','What would Mateo have done?',`<p>Imagine replaying the year with the same Mateo, family and school. Only Sofía’s decision changes. In the real world, both students enrol.</p><div class="box"><b>World A · Sofía goes</b><p>Mateo goes. Y(1) = 1</p><b>World B · Sofía stays</b><p>Try both possibilities for Mateo’s missing outcome.</p><div class="row wrap"><button onclick="world(1)">Mateo goes</button><button onclick="world(0)">Mateo stays</button></div><p id="world" aria-live="polite"></p></div>`,
-'Which version of World B actually happened?',['Mateo stayed.','Mateo went.','Neither. We only observe World A.'],2,
-'The unobserved alternative is the <b>counterfactual</b>. The individual effect is Y(1) − Y(0). We never see both for Mateo in the same year. A credible comparison can help estimate an average effect across many students.',''],
-['The cut-off','What changes at 475?',`<p>In the study, Chile’s loan rules used an admissions test cut-off. Think of two otherwise eligible students scoring 474 and 476. Their academic ability is probably similar, yet only one clears the score requirement.</p>
-<div class="box"><small>Illustration · older student enrolment</small><svg class="chart" viewBox="0 0 340 180" role="img" aria-label="Enrolment rises gradually with score and jumps from 18 to 36 percent at 475"><path d="M39 10V145H325M39 95H325M39 45H325" stroke="#bdcfc3" fill="none"/><g font-size="12" fill="#385c4f"><text x="6" y="99">20%</text><text x="6" y="49">40%</text><text x="30" y="164">465</text><text x="168" y="164">475</text><text x="310" y="164">485</text></g><path d="M180 12V145" stroke="#bf652c" stroke-dasharray="4 4"/><path d="M40 125L180 100M180 55L320 30" stroke="#196c53" stroke-width="4"/><circle id="dot" r="7" fill="#ffb54c" stroke="#713d1d" stroke-width="2"/></svg><label for="psu">Move Sofía’s score · <b id="mark"></b></label><input id="psu" type="range" min="465" max="485" value="474" oninput="plot()"><div id="loan" aria-live="polite"></div></div>`,
-'Why compare students very close to 475?',['They’re likely to be similar except for eligibility.','They all get identical scores.','Everyone above the cut-off enrols.'],0,
-'This is <b>regression discontinuity (RD)</b>. Follow the trend on each side to the cut-off and measure the vertical jump. The assumption is that without the rule, average outcomes would change smoothly there. Precise sorting or another policy starting at 475 could spoil the comparison.',
-'<p>It’s <b>fuzzy</b> because eligibility changes the chance of attending. Some students go without the loan and others stay home even when eligible. In a sharp design, the cut-off would determine treatment completely.</p>'],
-['The instrument','Whose score matters?',`<p>Keep your eye on Mateo. The researcher looks at his enrolment using <b>Sofía’s</b> exam score from the previous year. Her score has no role in calculating his loan eligibility.</p><div class="box flow">Z · Sofía clears the loan threshold<b>↓</b>T · Sofía attends university<b>↓</b>Y · Mateo attends a year later</div><p>The threshold gives Sofía an external nudge. We can use that nudge as an <b>instrument</b> to study the effect of her attendance.</p>`,
-'Who tells us about the effect of the nudge?',['Students who would go either way.','Students who go only when eligible.','Students who would stay home either way.'],1,
-'The middle group are called <b>compliers</b>. Their attendance changes when eligibility changes. We can estimate their share near the threshold under the design assumptions, even though we cannot identify individual compliers.',
-'<p>The change in Sofía’s probability of going is the <b>first stage</b>. The change in Mateo’s probability at that same cut-off is the <b>reduced form</b>.</p>'],
+['The lucky socks','You wear green socks for an exam and get your best mark. Your first thought is “I’m wearing these again.” Why does that story feel so convincing?',
+['Did the socks improve your result?','Yes, the timing proves it.|No, socks could never matter.|One result cannot tell us.',2],
+'Our minds turn a sequence into a story. That is useful for spotting possibilities, but we tend to remember the hits. A good mark might reflect revision, an easier paper, a calming ritual or luck. Even a very unlikely run can appear if you look for it in enough places.',
+'coins',
+'An [association] is a pattern across observations. A single coincidence is even weaker evidence. A [cause] makes a difference under some specified change.',
+'Record every test, including failures. Decide what counts as success before seeing any scores. Compare days when a coin chooses the socks. Use a consistent marking scheme.',
+'Choosing the best of many rituals after looking at scores favours chance winners. Try a fresh set of tests. Your earlier observations suggested a question. The new observations test it.',
+'Random assignment supports an average comparison under stable conditions. Repeated tests on one person can still have learning, carry-over and time trends. Randomise within comparable blocks of practice sessions.',
+['A shop changes its sign on its busiest day. What should you ask first?','How many colours were used?|What else was different that day?|Can we announce a record effect?',1,'A holiday or event could have brought extra shoppers. Timing alone leaves that open.'],
+'Why can a lucky streak mislead?','We remember successes and may have searched many patterns. Look for a fair comparison on fresh observations.'],
+['Two things rise together','On days when a beach kiosk sells more ice cream, the lifeguards make more rescues. The mayor wants to ban ice cream.',
+['Which explanation fits both facts?','Hot weather brings more swimmers and more customers.|Ice cream must make swimming dangerous.|Rescues must increase appetite.',0],
+'Imagine removing every cone from the beach. The sun still shines and families still swim. Two things can move together because a third thing changes both. In this example we can build exactly that world.',
+'beach',
+'Hot weather is a [common cause]. [Correlation] describes how two measurements move together. It cannot tell us which arrows belong in the story.',
+'Compare days with similar weather, tides and crowd patterns where sales still vary. First reason about whether each variable precedes the sales intervention. Never adjust for everything automatically.',
+'Layering by temperature alone will fail if an unrecorded festival increases both purchases and the number of swimmers. The causal claim needs a story about what else could explain the pattern.',
+'The graph sales ← heat → rescues encodes a proposed fork. In that graph, conditioning on heat blocks this path. If sales also change swimming behaviour, an additional causal path may remain.',
+['Umbrellas and traffic delays rise together. What could explain both?','Umbrellas necessarily slow cars.|Rain drives both changes.|A larger sample will remove the pattern.',1,'Rain can cause both umbrella use and slower driving. More rainy days can make the pattern clearer.'],
+'What is a common cause?','A factor that influences both things we compare, such as heat affecting sales and swimming.'],
+['The wrong question','A bank predicts exactly which savers will leave next month under its current policy. It can offer a bonus to just one group.',
+['Who should receive a bonus to prevent the most departures at equal cost?','Always the most likely to leave.|Always the most likely to stay.|Those most likely to change their decision.',2],
+'A forecast tells us who might leave. To allocate a bonus, compare how many would leave with and without it. Someone already moving abroad might leave under either option. Someone wavering over rates might stay.',
+'bank',
+'[Prediction] asks what is likely. [Intervention] means changing something deliberately. [Interpretability] helps us follow how a model works. [Explainability] helps us describe why it made a prediction.',
+'A predictive model might rely on declining balances. A feature explanation such as [SHAP] can show how much that signal contributes to a score. It cannot say that depositing money will keep a saver.',
+'Define the offer, target group, retention window and costs. Randomise offers within relevant groups, then compare retention. Evaluate the value of the resulting allocation rule on fresh data.',
+'Choosing by expected incremental benefit assumes a budget, costs and a welfare objective. Group averages do not identify individual responders. Check constraints, harms and uncertainty before using a rule.',
+['An advert model finds people most likely to buy. Who could waste the advertising budget?','Those who would buy anyway.|Everyone with low predicted sales.|Nobody if predictions are accurate.',0,'Buyers who would purchase anyway generate no extra sale from the advert.'],
+'How can a perfect forecast give bad advice?','A forecast under today’s policy does not reveal who will change when the policy changes.'],
+['The missing world','Nia takes a walking break at lunch and sleeps seven hours. How much did the walk change her sleep that night?',
+['Which comparison would answer this exactly?','Her sleep last Tuesday.|Her sleep that same night if she had skipped the walk.|A friend’s sleep tonight.',1],
+'Imagine copying the entire day just before lunch. In one copy Nia walks. In the other she stays at her desk. Everything up to lunch matches. Later differences caused by the walk can unfold. Only one copy can actually happen.',
+'world',
+'Each possible result is a [potential outcome]. The unrealised one is a [counterfactual]. An [individual effect] compares the two for one person at one time.',
+'Yesterday is tempting as a substitute, but workload and caffeine may differ. Randomly assigning walks over many suitable days may help answer an average question. It still cannot recreate tonight.',
+'Distinguish the effect of offering a walk from taking one. Specify duration, intensity, comparison activity and sleep measurement. Different versions may change the answer.',
+'Observing one potential outcome per unit leaves their joint distribution unidentified in general. Even if an experiment identifies both population means, it need not identify the distribution of individual effects.',
+['A pupil passes after tutoring. Can we conclude tutoring was necessary?','Yes, because tutoring came first.|Yes, if most pupils pass.|No. They might have passed anyway.',2,'We never observe that same pupil under both choices in the same circumstances.'],
+'What is the fundamental problem of causal inference?','For one unit at one time we see only the outcome under the option actually taken.'],
+['Building a fair comparison','A school has 100 eligible pupils and 50 places on a revision programme. Volunteers already do more homework. How could you compare results fairly?',
+['What is the most promising starting design if a fair lottery is acceptable?','Give places to the keenest pupils.|Assign places by a fair draw.|Compare volunteers with last year’s pupils.',1],
+'A draw gives every eligible pupil the same chance of an offer. Over many draws neither group tends to start ahead. A single draw can still put more experienced pupils on one side. Try it.',
+'draw',
+'[Randomisation] uses chance to assign an offer. The [control group] provides a comparison. A [sample] is the set actually studied. Random assignment and representative sampling solve different problems.',
+'Record who was offered a place, even if they never attended. Compare everyone as assigned. Track the same outcome at the same time for both groups.',
+'This estimates the effect of an offer, often called [intention to treat]. Dropping absent pupils could reintroduce selection. Losing many low scorers in one group could distort the result.',
+'Under complete randomisation with fixed potential outcomes, the difference in assigned group means is unbiased over assignments for the sample average offer effect, assuming consistency and no interference. Transport to another school needs a separate argument.',
+['Half the pupils offered a place attend. Which group should represent the offer?','Only those who attended.|Only the top performers.|Everyone offered a place.',2,'Keeping the original groups preserves the lottery comparison for the effect of offering.'],
+'Does a fair draw guarantee perfect balance?','No. It prevents systematic selection in expectation. Chance imbalance can remain.'],
+['The salary illusion','Staff who take an optional course earn more. Managers want to buy the course for everyone. What if the keenest staff also pursue promotions independently?',
+['Could the salary gap be positive if the course does nothing?','Yes, if motivation influences both choices and pay.|No, zero effect means zero observed gap.|Only in a small company.',0],
+'Suppose highly motivated staff earn more even without training and sign up more often. The course group starts with an advantage. Compare similar staff first, then average those comparisons across the workforce.',
+'pay',
+'This is [confounding]. A measured [confounder] can help us build a fairer comparison. [Adjustment] here gives both groups the same mix of motivation levels.',
+'Within each motivation group, subtract the average untrained salary from the trained average. Weight the two gaps by each group’s share of all workers. Compare your result with the true effect in this invented world.',
+'We built motivation as the only common cause. Real employers rarely measure motivation perfectly. Even perfect balance on recorded variables does not prove that unrecorded differences have vanished.',
+'This is direct [standardisation]. It identifies the population mean contrast under [exchangeability] given motivation, [positivity] and [consistency]. At perfect sorting the observed data cannot supply each within-group comparison.',
+['What if all highly motivated staff train and nobody else does?','More rows will always solve it.|There is no within-group comparison.|The raw gap is now causal.',1,'Each level of motivation has a missing treatment option. More rows following the same rule cannot fix it.'],
+'Why can adjustment fail?','A common cause may be missing, the adjustment variable may be unsuitable, or comparable cases may be absent.'],
+['Which questions need causality?','A product team asks why withdrawals rose. Before opening a dataset, find out what decision they need to make.',
+['Which question specifically requires a causal comparison?','How many withdrew last month?|Who is likely to withdraw?|Would changing the rate prevent withdrawals?',2],
+'Start with the action you could take. Reporting a total needs accurate records. Forecasting needs evidence that patterns hold in the future. Changing a policy needs evidence about what happens under another option.',
+'flags',
+'A clearly defined target quantity is an [estimand]. Write who, what change, compared with what, which outcome, and by when. Ask whether the data and assumptions can determine that quantity. This is [identification].',
+'For a rate offer, start with one row per eligible customer at the decision time. Record eligibility, assignment, pre-offer history, offer date, withdrawals over a fixed period and missing follow-up. Distinguish customers from accounts.',
+'An account opened after the offer may itself reflect the offer. Selecting only new accounts changes the comparison. If you have only a monthly total and no credible comparison, report the trend and improve the design.',
+'Separate identification from [estimation]. If different plausible worlds match the observed data but imply distinct effects, more precise fitting cannot choose between them. Consider sensitivity analysis or bounds.',
+['You only need last month’s withdrawal total. What is appropriate?','Reconcile and aggregate transactions.|Fit a causal forest.|Find an instrument.',0,'A descriptive task needs a reliable definition and clean data. No intervention is being compared.'],
+'Which five details define a causal question?','The population, intervention, alternative, outcome and time horizon.'],
+['From evidence to action','In an invented trial, 80 of 100 customers stay without a reminder and 83 of 100 stay with one. Should the team roll it out?',
+['What would you want before deciding?','Only the relative increase.|Costs, uncertainty and possible downsides.|Only the number of messages sent.',1],
+'The observed difference is three extra customers per hundred. If each additional retained customer is worth £40, the estimated gain is £120 before costs. But the next 100 may behave differently. A decision needs more than a positive number.',
+'value',
+'The absolute difference is three [percentage points]. Relative to 80, the increase is 3.75%. Always give the starting rate. [Uncertainty] reflects how little a single comparison may tell us.',
+'Check who was included and how long retention lasted. Count the cost for all messages. Check whether the people receiving them experience unwanted contact or unequal treatment.',
+'With independent groups, a rough 95% interval for the difference is about −8 to +14 points. The trial is compatible with losses and gains. Avoid a confident claim that reminders worked.',
+'The illustrative normal interval uses 1.96 times the square root of the sum of each group’s observed proportion times its complement divided by its size. This approximation can perform poorly for sparse or clustered outcomes. A policy decision also needs assumptions about future populations.',
+['A study finds a local effect near a loan threshold in Chile. Can you apply it to all UK students?','Yes, use the same number.|Yes, if the estimate is precise.|Only with further evidence about transfer.',2,'The people and institutions may differ. Ask who changed their decision and why.'],
+'What belongs next to an effect estimate?','The comparison, population, timing, uncertainty, assumptions, costs, harms and limits to generalisation.']
+];
 
-['The 11-point effect','Why divide the two jumps?',`<p>Imagine 1,000 comparable pairs. Using the paper’s rounded estimates, eligibility generates about 180 extra older enrolments and 20 extra younger enrolments. Only some older students changed their decision, so we scale the smaller jump by the share who switched.</p>
-<div class="box"><small>Wald ratio · simulated pairs</small><br><label for="first">Older student jump <b id="f"></b></label><input id="first" type="range" min="0" max="40" value="18" oninput="ratio()"><label for="reduced">Younger student jump <b id="r"></b></label><input id="reduced" type="range" min="0" max="8" value="2" oninput="ratio()"><div id="answer" aria-live="polite"></div><button onclick="$('#first').value=18;$('#reduced').value=2;ratio()">Restore study estimates</button></div><p>Try halving the older jump while keeping the younger jump fixed. Then move the older jump to zero.</p>`,
-'What does the original 2 percentage point jump measure?',['The effect of Sofía’s eligibility on younger neighbours’ enrolment.','The effect of Sofía attending on Mateo.','The effect of Mateo’s own loan.'],0,
-'Eligibility moves younger enrolment by about 2 points. Scaling by the 18-point first stage gives 2 ÷ 18 ≈ 0.111, or <b>11.1 percentage points</b>. For scale, a hypothetical 30% chance would become 41.1%.',
-'<details><summary>Who does this estimate apply to?</summary><p>The <b>local average treatment effect (LATE)</b> applies to younger neighbours of older students near the threshold whose enrolment changes because of eligibility. Generalising to everyone requires further evidence.</p></details><details><summary>How does this relate to two-stage least squares?</summary><p>First, model older attendance using eligibility and score trends on either side. Then use the predicted attendance with the same controls to model younger enrolment. With a single instrument and matching specifications, the instrumental variable estimate is the ratio of the two jumps. The paper also reports robust RD estimates. See Figure 2 and Table 2.</p></details>'],
-['Break the argument','Can you find a shortcut?',`<p>Suppose Sofía qualifies, tells Mateo about funding, then stays home. Mateo enrols because he learned how to pay for university.</p><div class="box flow">Eligibility → Funding advice → Mateo enrols<b>Sofía never attended.</b></div>`,'Which assumption is under threat?',['Relevance','Monotonicity','Exclusion restriction'],2,
-'There’s a route from eligibility to Mateo that bypasses Sofía’s attendance. If he learns about funding only because she went, that could be part of the effect we want to measure.',
-`<h3>Five checks for a causal claim</h3>`+['Relevance|Does the rule change older attendance? A tiny first stage makes the ratio unstable.','Continuity|Would potential outcomes vary smoothly at 475? Check for other policies starting there.','No precise sorting|Can students engineer a score just above 475? Look for bunching and sudden changes in background characteristics. The paper checks both.','Exclusion|Could eligibility influence the younger student even if the older one stays home? This assumption cannot be proven by the score plot.','Monotonicity|Assume nobody who would have attended without eligibility stays home because they qualify.'].map(a=>'<details><summary>'+a.split('|')[0]+'</summary><p>'+a.split('|')[1]+'</p></details>').join('')+'<p>The study found stronger effects where university exposure was low. Applications increased, with little evidence of improved academic performance. Those patterns suggest a possible explanation, without establishing exactly what neighbours said to each other.</p>'],
-['Try a new case','Would a better rate keep savers?',`<p>A fictional bank automatically changes the interest rate at £50,000. Customers on the higher rate stay longer. You want to estimate the effect of the rate on retention.</p><div class="box row"><div>£49,999<div class="big">3.5%</div></div><div>£50,000<div class="big">4.5%</div></div></div><p>Comparing close balances sounds promising. But customers can top up before the bank measures their balance.</p>`,
-'What should you investigate first?',['Whether a bigger prediction model improves accuracy.','Whether customers cluster above £50,000 or unlock other perks there.','Whether all high-balance customers stay longer.'],1,
-'Committed savers might deliberately top up. If the people just above the threshold are systematically different, their higher retention could reflect that selection. Another benefit starting there would also make the rate effect hard to isolate.',
-'<h3>Your five questions for the next paper</h3><ol><li>What changes?</li><li>Whose outcome do I measure?</li><li>What else could explain the pattern?</li><li>Where do I get a credible comparison?</li><li>What would break it?</li></ol>']
-];
-function world(v){$('#world').innerHTML='<br>Effect = 1 − '+v+' = '+(1-v)+'. '+(v?'He would have gone anyway.':'In this imagined world, Sofía going changes his decision.')}
-function plot(){let x=+$('#psu').value,y=18+x-475+(x>=475?18:0);$('#dot').setAttribute('cx',180+14*(x-475));$('#dot').setAttribute('cy',145-2.5*y);$('#mark').textContent=x;$('#loan').textContent=(x>=475?'Meets':'Below')+' the score requirement · '+y+'% illustrative chance of enrolment.'}
-function ratio(){let a=+$('#first').value,b=+$('#reduced').value;$('#f').textContent=a+' points';$('#r').textContent=b+' points';$('#answer').innerHTML='<div class="big">'+(a?b+' ÷ '+a+' ≈ '+(100*b/a).toFixed(1)+' pp':'Undefined')+'</div><p>'+(a?b>a?'Over 100 percentage points is impossible as a true effect on a binary outcome. Check assumptions and estimation noise.':10*b+' extra younger enrolments per '+10*a+' extra older enrolments. pp means percentage points.':'No change in older attendance means no leverage to estimate its effect.')+'</p>'}
-const cards=[
-['Counterfactual','Mateo enrolled after Sofía went. What outcome is missing?','Whether Mateo would have enrolled had Sofía stayed home.'],
-['Confounding','A school encourages both neighbours to enrol. Why does this matter?','School quality is a common cause. The two decisions could move together even without peer influence.'],
-['Prediction','Why can a perfect enrolment forecast miss the causal effect?','It can exploit shared background without telling us what changes if we intervene.'],
-['Regression discontinuity','Why focus on 474 and 476?','The rule changes sharply while we expect other determinants to change smoothly.'],
-['Fuzzy RD','Why is this a fuzzy design?','The score changes the probability of attendance. It doesn’t decide who attends.'],
-['Instrument','Name Z, T and Y from memory.','Z is older loan eligibility at the threshold. T is older attendance. Y is younger attendance a year later.'],
-['First stage','Which jump goes in the denominator?','The jump in older attendance at the threshold, about 18 percentage points.'],
-['Reduced form','Which jump goes on top?','The jump in younger attendance at the older student’s cut-off, about 2 points.'],
-['Wald ratio','Why is 2 divided by 18?','We scale the younger response by the share of older students whose behaviour changed. The result is about 11.1 percentage points.'],
-['LATE','Whose effect does the ratio estimate?','The effect on younger neighbours of older students near the cut-off who enrol because they qualify.'],
-['Exclusion','What if Sofía shares funding advice and stays home?','Eligibility could change Mateo’s decision without changing Sofía’s attendance. That bypass threatens exclusion.'],
-['Monotonicity','Who would be a defier here?','Someone who would enrol without eligibility but would stay home if eligible. Monotonicity rules this out.'],
-['Sorting','Why worry about customers topping up to £50,000?','They may be especially committed savers. Comparing either side could mix motivation with the rate effect.'],
-['Continuity','What should be smooth at the cut-off?','Average potential outcomes in the absence of a change in treatment. A second policy jumping there is a warning.'],
-['Relevance','What happens if the first stage is zero?','The instrument does not move attendance at the threshold. We cannot divide by zero to identify the effect.']
-];
-const quiz=[
-['An area gets a better school. Both neighbours enrol. What role could the school play?',['Instrument','Confounder','Counterfactual'],1,'A common cause can explain both decisions.'],
-['The older jump is 20 points. The younger jump is 3. What is the implied local effect?',['15 percentage points','17 percentage points','3 percentage points'],0,'3 ÷ 20 = 0.15. On a probability scale that is 15 percentage points.'],
-['A student attends whether or not they qualify. Who are they?',['Complier','Defier','Always-taker'],2,'Their attendance stays at one under either eligibility status.'],
-['A university publishes loan advice to younger neighbours only when an older student qualifies. What is threatened?',['Monotonicity','Exclusion','Relevance'],1,'Advice can affect younger attendance directly, even if the older student stays home.'],
-['The cut-off jumps older attendance by zero. Can you calculate the attendance effect?',['Yes, it must be zero.','Yes, use the younger jump alone.','No. The instrument has no first stage.'],2,'Without a shift in treatment, we cannot use the threshold to estimate its effect.'],
-['At £50,000 the bank adds both a higher rate and free insurance. What can a credible jump capture?',['The package of benefits','The interest rate alone','Insurance alone'],0,'The two benefits move together. Separating them needs additional variation.'],
-['Who is the 11-point estimate most relevant to?',['Every student in Chile','Younger neighbours of compliers near 475','Only students who always attend'],1,'Local refers to the cut-off and the students whose choice responds to eligibility.'],
-['In a new scheme, everyone above the cut-off gets mentoring and nobody below does. Which design fits mentoring receipt?',['Sharp RD','Fuzzy RD','Randomised trial'],0,'The rule determines mentoring receipt exactly.'],
-['A test lets students pay for one extra mark. Scores pile up just above 475. What worries you?',['Small sample size','A missing outcome','Sorting around the threshold'],2,'Students able to pay may differ in ways that also influence attendance.'],
-['You predict 80% retention for a saver with a bonus. What else do you need for a causal effect?',['A credible estimate of retention without the bonus for comparable savers','More decimal places','The model’s feature importance'],0,'The missing comparison is what would happen without the offer.']
-];
 
-function indices(arr){return arr.map((_,i)=>i)}
-function shuffle(a){for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
-function go(m){mode=m;save();$('nav').innerHTML=['Learn','Flashcards','Challenge'].map((t,i)=>`<button onclick="go(${i})" class="${i===m?'on':''}" aria-pressed="${i===m}">${icon(icons[i])}${t}</button>`).join('');window.scrollTo(0,0);
-if(!m){$('main').innerHTML=`<section class="hero"><div class="tag">Causal inference · Case 01</div><h1>The neighbour<br><i>effect</i></h1><p>If your neighbour goes to university, are you more likely to go too? Explore a real study from Chile, one decision at a time.</p><button class="primary" onclick="lesson(state.page)">${state.wins.filter(x=>x[0]=='l').length===7?'Review lesson':state.page||state.wins.includes('l0')?'Continue lesson':'Start lesson'} ${arrow}</button>${scene()}</section><div id="lesson" class="grid"><aside></aside><article class="panel"></article></div>`;lesson(state.page,false)}else{$('main').innerHTML='<article class="solo panel"></article>';if(m===1)startDeck();else startQuiz()}}
-function path(){let n=state.wins.filter(x=>x[0]=='l').length;$('aside').innerHTML=`<div class="row"><small>Lesson path</small><b>${n} / 7</b></div><div class="track"><div style="width:${100*n/7}%"></div></div><div class="steps">${lessons.map((l,i)=>`<button onclick="lesson(${i})" class="step ${state.page===i?'on':''} ${state.wins.includes('l'+i)?'done':''}"><span>${state.wins.includes('l'+i)?'✓':i+1}</span>${l[0]}</button>`).join('')}</div>`;let e=$('.step.on');$('.steps').scrollLeft=e.offsetLeft-5}
-function lesson(i,scroll=true){state.page=i;save();path();let l=lessons[i];$('article').innerHTML='<small>Lesson 0'+(i+1)+' / 07</small><h2>'+l[1]+'</h2>'+l[2]+'<h3>'+l[3]+'</h3>'+choices(l[4]);if(i===2)plot();if(i===4)ratio();if(scroll)$('#lesson').scrollIntoView()}
-function choices(a){return a.map((t,i)=>`<button class="choice" onclick="pick(${i})"><span class="letter">${'ABC'[i]}</span>${t}</button>`).join('')+'<div id="reply" aria-live="polite"></div>'}
-function pick(i){let j=mode?round[0]:state.page,l=mode?quiz[j]:lessons[j],right=l[mode?2:5],ok=i===right,id=(mode?'q':'l')+j,newWin=!state.wins.includes(id);
-if(ok&&newWin)state.wins.push(id);if(mode){if(ok)score++;else miss.push(j)}else path();save();
-document.querySelectorAll('.choice').forEach((b,k)=>{b.disabled=true;if(k===right)b.classList.add('good');else if(i===k)b.classList.add('wrong')});
-$('#reply').innerHTML=`<div class="feedback ${ok?'good':'wrong'}"><b>${ok?'Correct'+(newWin?' · +10 XP':''):'Answer '+ 'ABC'[right]+' · '+(mode?'Back for review':'Try it again below')}</b><p>${l[mode?3:6]}</p></div>${mode?'':l[7]}<div class="row wrap">${!mode&&!ok?'<button onclick="lesson(state.page)">Try again</button>':''}<button class="primary" onclick="${mode?'nextQ()':j===6?'go(1)':'lesson(state.page+1)'}">${mode?round.length===1?'See results':'Next question':j===6?'Practise cards':'Next lesson'} ${arrow}</button></div>`;
-if($('#reply').getBoundingClientRect().bottom>innerHeight)$('#reply').scrollIntoView({block:'center'})}
-function startDeck(type=0){deck=indices(cards).filter(i=>type===1?state.again.includes(i):type===2||!state.known.includes(i));if(type===2)shuffle(deck);else deck.sort((a,b)=>Number(state.again.includes(b))-Number(state.again.includes(a)));card()}
-function card(){flipped=false;$('article').innerHTML=`<small>Active recall · ${state.known.length} / ${cards.length} known</small><h2>Flashcards</h2><div class="row wrap"><button onclick="startDeck()">To learn (${cards.length-state.known.length})</button><button onclick="startDeck(1)">Revisit (${state.again.length})</button><button onclick="startDeck(2)">Shuffle all</button></div><div id="face"></div>`;if(!deck.length){$('#face').innerHTML='<h3>Nothing left in this deck.</h3><p>Shuffle all cards for another pass, or test yourself.</p><button class="primary" onclick="go(2)">Take the challenge →</button>';return}face()}
-function face(){let c=cards[deck[0]];$('#face').innerHTML=`<button class="flip ${flipped?'back':''}" onclick="flipped=!flipped;face();$('.flip').focus({preventScroll:true})"><small>${flipped?c[0]:deck.length+' remaining'}</small>${c[flipped?2:1]}<small>${flipped?'Show question':'Think first · Tap to reveal'}</small></button>${flipped?'<div class="row"><button onclick="grade(false)">Again</button><button class="primary" onclick="grade(true)">Got it ✓</button></div>':'<p class="muted">Recall the answer aloud. Cards marked Again return after up to three others. Each known card counts for 5 XP.</p>'}`}
-function grade(ok){let n=deck.shift();for(let k of ['again','known'])state[k]=state[k].filter(a=>a!==n);state[ok?'known':'again'].push(n);if(!ok)deck.splice(3,0,n);save();card()}
-let total;
-function startQuiz(retry=false){round=shuffle(retry?[...miss]:indices(quiz));total=round.length;score=0;miss=[];question()}
-function nextQ(){round.shift();question()}
-function question(){window.scrollTo(0,0);let q=quiz[round[0]];$('article').innerHTML=q?`<div class="row"><small>Challenge · ${total-round.length+1} / ${total}</small><b>${score} correct</b></div><div class="track"><div style="width:${100*(total-round.length)/total}%"></div></div><h2>${q[0]}</h2>${choices(q[1])}<p class="muted">Earn 10 XP the first time you solve each question.</p>`:`<small>Round complete</small><h2>${score} / ${total} correct</h2><p>${miss.length?'Try the missed questions again. Explain the answer before choosing.':'All clear. Try explaining the two jumps to a friend without using any statistical terms.'}</p><div class="row wrap">${miss.length?'<button class="primary" onclick="startQuiz(true)">Retry missed ('+miss.length+')</button>':''}<button onclick="startQuiz()">New round</button><button onclick="go(1)">Flashcards</button></div>`}
-go(0)
+// Term | meaning | application or warning
+const words=`Cause|A change that makes a difference to an outcome under a specified comparison.|Ask what would change if we offered a bonus instead of the usual terms.
+Association|The distribution of one variable differs with another.|Buying ice cream and needing rescue can vary together because of heat.
+Correlation|A measure of how two quantities vary together. Pearson correlation measures linear association.|Zero Pearson correlation can hide a strong curved relationship.
+Common cause|A factor upstream of two variables.|A storm can cause both umbrella sales and delays.
+Confounding|A treatment comparison mixes a causal effect with differences present through other paths.|Trainees might already have earned more without the course.
+Confounder|A pre-treatment factor that can help block a noncausal path between treatment and outcome, often a common cause.|Motivation affects both course uptake and pay. Timing alone does not make a variable safe to adjust for.
+Prediction|An estimate of an unknown outcome using available information.|An accurate forecast of leaving may tell us little about a bonus.
+Intervention|A specified change to the process that normally determines a variable.|Offer a particular bonus on a specific date.
+Interpretability|How readily a person can understand how a model works.|A small decision tree lets a reader follow each split.
+Explainability|Ways to describe how a model produced its output.|A local explanation can reveal model behaviour without establishing cause.
+SHAP|Shapley additive explanations assign parts of a prediction difference to features under a chosen comparison scheme.|Contributions depend on the background distribution. They are not automatically intervention effects.
+Potential outcome|The outcome a unit would have under one specified option.|Y(1) might be Nia’s sleep after a walk.
+Counterfactual|An alternative to the realised history, or the outcome under that alternative.|After a walk, sleep without that walk is unobserved.
+Individual effect|A contrast between two potential outcomes for the same unit.|Y(1) − Y(0) could be two hours even if the population average is zero.
+Randomisation|Using a chance mechanism to assign options with known probabilities.|A lottery prevents systematic allocation by motivation in expectation.
+Control group|The group assigned to the comparison condition.|Usual care can be an active comparison.
+Sample|The units included in a study.|A trial at one school may not represent every school.
+Intention to treat|Comparing people by initial assignment regardless of what they actually receive.|Estimate the effect of offering a place, including people who never attend.
+Adjustment|Accounting for other variables when comparing groups.|Compare trainees and non-trainees with the same measured motivation. Adjusting for a collider can add bias.
+Standardisation|Average group-specific predictions over the same target distribution.|If strata have effects 2 and 6 with equal weights, the standardised effect is 4.
+Exchangeability|Groups would have comparable potential outcomes under each option, possibly after conditioning on covariates.|Check why people receive treatment. Measured balance cannot rule out hidden causes.
+Positivity|Every option being compared must be possible in each relevant subgroup.|If no low-motivation employee trains, that comparison is unsupported there.
+Overlap|How well the groups share comparable characteristics in the data.|A tiny group can make estimates noisy even with theoretical positivity.
+Consistency|The outcome observed under the treatment actually received equals the potential outcome for that specified treatment.|A vague treatment like training can hide very different courses.
+Estimand|The precise quantity we want to learn.|Average 30-day retention under a bonus minus retention under usual terms.
+Identification|Whether the target follows uniquely from the observable distribution and stated assumptions.|Even infinitely many observations may not identify a causal effect.
+Estimation|Using data to approximate a target.|Take the difference in sample retention rates.
+Percentage points|The absolute difference between two percentages.|80% to 83% is 3 percentage points, a 3.75% relative increase.
+Uncertainty|How imperfect our knowledge is because of sampling, measurement or assumptions.|A narrow sampling interval can still surround a biased estimate.
+Treatment|The option or action being compared.|Make a distinction between a course offer and course attendance.
+Exposure|The condition experienced by a unit.|Living near a student who attends university.
+Outcome|The result we measure at a specified time.|University enrolment the following year.
+Unit|One entity receiving a condition or contributing a measurement.|A customer can own several accounts.
+Population|The full set of units a question concerns.|All savers eligible on 1 June.
+Covariate|A recorded characteristic used in an analysis.|A prior balance can help describe a customer.
+Mediator|A variable on a causal path from treatment to outcome.|A course builds skills which improve pay. Adjusting for skills can remove part of the total effect.
+Collider|A variable with two arrows pointing into it on a path.|Admission influenced by grades and sport can make the two appear related among admitted pupils.
+Moderator|A characteristic along which a relationship differs.|Age may modify a reminder’s effect. Specify the scale.
+Effect modifier|A characteristic across which a causal contrast differs on a specified scale.|A bonus might add 2 points in one group and 6 in another.
+Instrument|A source of variation that moves treatment and satisfies the required independence and exclusion conditions for a particular design.|An eligibility threshold can shift attendance. A direct route to the outcome threatens the interpretation.
+Assignment mechanism|The rule or process determining who receives an option.|A lottery and a voluntary sign-up produce different comparisons.
+Estimator|A rule that transforms a sample into an estimate.|Subtract the two sample means.
+Estimate|The number produced by an estimator for one dataset.|A 3-point gap in the reminder example.
+Inference|Drawing conclusions about a target and its uncertainty from evidence and assumptions.|Report a plausible range alongside the point estimate.
+Causal effect|A contrast of outcomes under different interventions.|Compare equal populations under a bonus and no bonus.
+Direct effect|An effect along routes outside a specified mediator, under a chosen definition.|Compare offers while holding message frequency fixed.
+Indirect effect|An effect transmitted through a specified intermediate process.|An offer may affect retention by changing engagement. Separating routes needs extra assumptions.
+Total effect|The contrast allowing all downstream processes to respond.|Let engagement change naturally under each offer.
+Spillover effect|An intervention on one unit changes another unit’s outcome.|Funding for one student may influence a neighbour.
+Interference|One unit’s outcome depends on another unit’s treatment.|Classmates may share course materials.
+ATE|Average treatment effect. The population mean of individual causal differences.|Average Y(1) minus average Y(0).
+ATT|Average treatment effect among those treated.|How much did trainees gain compared with skipping training?
+CATE|Conditional average treatment effect in a subgroup defined by characteristics.|Compare the effects among customers of the same tenure.
+LATE|Local average treatment effect for units whose treatment responds to a particular instrument under suitable assumptions.|For a fuzzy threshold design focus on compliers near the cut-off.
+Complier|Someone who receives treatment when encouraged and does not receive it otherwise.|Usually we cannot label individuals from one observed choice.
+Exclusion restriction|The instrument affects the outcome only through the specified treatment.|Advice reaching a neighbour without attendance could violate it.
+Monotonicity|In a binary encouragement design, no one moves against the assumed direction of encouragement.|Nobody skips university precisely because they gain eligibility.
+First stage|How treatment changes with an instrument.|A jump of 18 percentage points in older attendance.
+Reduced form|In this instrument example, how the outcome changes with the instrument.|A 2-point jump in younger enrolment.
+Wald ratio|The outcome change divided by the treatment change induced by a binary instrument, or analogous jumps at a cut-off.|2 divided by 18 is about 0.111. A zero denominator rules this out.
+Regression discontinuity|Use an assignment threshold to compare limits of outcomes from either side under continuity assumptions.|At 475 funding access changes. Fuzzy means receipt is not determined exactly.
+DAG|Directed acyclic graph. Arrows have a direction and cannot form a directed loop.|Draw time explicitly when actions feed back into later decisions.
+Bias|The long-run mean of an estimator minus the target.|One observed estimation error need not be systematic.
+Confidence interval|A range from a procedure designed to cover a fixed target at a stated long-run rate under assumptions.|95% refers to repeated use of the procedure.
+Selection bias|Distortion from how observations enter or remain in an analysis.|Dropping participants based on post-treatment events can change group comparability.
+SUTVA|Stable unit treatment value assumption. No relevant hidden treatment versions and no interference.|Sharing training materials between groups can violate it.`.split('\n').map(s=>s.split('|'))
+
+
+// All examples are generated locally. No personal data.
+function rng(seed){
+ let n=seed>>>0
+ return ()=>{n=(Math.imul(n,1664525)+1013904223)>>>0;return n/4294967296}
+}
+function simulate(n,strength,effect,seed){
+ const random=rng(seed),data=[],cells=Array.from({length:4},()=>[0,0])
+ for(let i=0;i<n;i++){
+  const m=+(random()<.5), t=+(random()<.5+(m-.5)*strength/100)
+  const y0=32000+12000*m+Math.round((random()+random()+random()-1.5)*7000)
+  const y=y0+t*effect,cell=cells[m*2+t]
+  cell[0]++;cell[1]+=y
+  data.push([i+1,m,t,y,y0,y0+effect])
+ }
+ const [a,b,c,d]=cells
+ const gap=(x,y)=>x[0]&&y[0]?y[1]/y[0]-x[1]/x[0]:NaN
+ const raw=gap([a[0]+c[0],a[1]+c[1]],[b[0]+d[0],b[1]+d[1]])
+ const adjusted=((a[0]+b[0])*gap(a,b)+(c[0]+d[0])*gap(c,d))/n
+ return {raw,adjusted,cells,data}
+}
+const defaults={coins:[10,1],beach:[25,0],bank:[2,8],world:[6,0],draw:[1],pay:[70,0,500,42,0],flags:[0],value:[1,40]}
+let params=structuredClone(defaults)
+const names=['The lucky streak','Beach weather','Who would change?','Parallel worlds','The school lottery','The salary illusion','Question finder','The decision desk']
+const cash=x=>Number.isFinite(x)?Math.round(x).toLocaleString('en-GB',{style:'currency',currency:'GBP',maximumFractionDigits:0}):'Unavailable'
+function lab(k){
+ let a=params[k]
+ function slide(i,title,min,max,step=1){return '<label>'+title+' <output id="v'+i+'">'+a[i]+'</output><input aria-label="'+title+'" type="range" min="'+min+'" max="'+max+'" step="'+step+'" value="'+a[i]+'" oninput="update('+i+',+this.value)"></label>'}
+ function act(i,v,t){return '<button class="btn solid" onclick="update('+i+','+v+')">'+t+'</button>'}
+ let controls={
+ coins:()=>slide(0,'People testing a lucky ritual',1,100,1)+act(1,'params.coins[1]+1','Toss again'),
+ beach:()=>slide(0,'Temperature in °C',15,35)+slide(1,'Cones taken off sale',0,100),
+ bank:()=>slide(0,'Extra savers kept per 100 · high risk',0,20)+slide(1,'Extra savers kept per 100 · moderate risk',0,20),
+ world:()=>slide(0,'Hours slept without the walk',4,10)+act(1,'1-params.world[1]','Switch observed day'),
+ draw:()=>act(0,'params.draw[0]+1','Run another lottery'),
+ pay:()=>slide(0,'Sorting by motivation (%)',0,100,5)+slide(1,'True annual course effect (£)',-6000,6000,250)+slide(2,'Employees',100,5000,100)+slide(3,'Random seed',1,100)+
+ '<div class="actions">'+act(4,'1-params.pay[4]','Hide / show motivation')+act(3,'params.pay[3]%100+1','New sample')+'</div>',
+ flags:()=>'<div class="actions">'+['Report','Forecast','Random offer','Self-selection','No comparison'].map((s,j)=>act(0,j,s)).join('')+'</div>',
+ value:()=>slide(0,'Cost per reminder (£)',0,4,.1)+slide(1,'Value of each extra retained saver (£)',10,100,5)
+ }
+ return '<div class="box"><div class="row"><small>Simulation · '+names[Object.keys(defaults).indexOf(k)]+'</small><button onclick="resetLab()">Reset ↺</button></div>'+controls[k]()+'<div id="result" aria-live="polite"></div></div>'+(k==='world'?population():'')
+}
+
+function update(i,v){params[labKey][i]=v;if($('#v'+i))$('#v'+i).textContent=v;results()}
+function resetLab(){params[labKey]=[...defaults[labKey]];$('#lab').innerHTML=lab(labKey);results();if(labKey==="world"){full=false;mask=3;pairs()}}
+function bar(label,x,max,color='#25866c'){return '<div style="margin:12px 0">'+label+' <b>'+x+'</b><div class="bar" style="width:'+100*x/max+'%;background:'+color+'"></div></div>'}
+function results(){
+ const k=labKey,[x,y,n,seed,hidden]=params[k]
+ let s=''
+ if(k==='coins'){
+ let r=rng(y+8754),hits=0,rows=''
+ for(let i=0;i<x;i++){let a=Array.from({length:4},()=>r()<.5?'●':'○').join('');if(a==='●●●●')hits++;if(i<5)rows+='<div>Person '+(i+1)+' &nbsp; '+a+'</div>'}
+ s='<p>Four independent coin tosses each. A filled circle is heads. The ritual has no effect.</p>'+rows+'<h3>'+hits+' of '+x+' got four heads</h3>Each person has a 1 in 16 chance. Try 100 people. How many stories might you hear if only the lucky ones tell you?'
+ }
+ if(k==='beach'){
+ let sold=Math.max(0,(x-14)*8-y)
+ s=bar('Cones sold',sold,168)+bar('Rescues',Math.floor((x-15)/4)+1,6,'#d88948')+'The scales differ. Change only sales, then only temperature. In this invented beach, weather drives both measures. Removing cones never changes rescues.'
+ }
+ if(k==='bank')s='<h3>Expected departures per 100</h3><table><tr><th>Group</th><th>No bonus</th><th>Bonus</th></tr><tr><td>High risk</td><td>80</td><td>'+(80-x)+'</td></tr><tr><td>Moderate risk</td><td>30</td><td>'+(30-y)+'</td></tr></table><p>At equal cost, '+(x===y?'both save the same number.':'choose the '+(x>y?'high':'moderate')+' risk group to prevent '+Math.max(x,y)+' departures.')+' These invented effects are known here. Real forecasts alone cannot supply them.</p>'
+ if(k==='world')s='<div class="cols">'+[7,x].map((v,i)=>'<div class="panel"><small>'+(i===y?'Observed':'Imagined')+'</small><h3>'+(i?'No walk':'Walk')+'</h3>'+bar('Hours',v,10,i===y?'#24826b':'#da8644')+'</div>').join('')+'</div><h3>Effect of walking = 7 − '+x+' = '+(7-x)+' hours</h3>Try 5, 7 and 9 with walking observed. The same seven hours fits benefit, no change or harm. Only this simulator lets you see both possibilities.'
+ if(k==='draw'){
+ let r=rng(6100+x),a=Array.from({length:100},(_,i)=>+(i<50))
+ for(let i=99;i;i--){let j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}
+ let m=a.slice(0,50).reduce((a,b)=>a+b)
+ s='<h3>Experienced pupils among 50 per group</h3>'+bar('Offered',m,50)+bar('No offer',50-m,50,'#cc8445')+'There are 50 experienced pupils in total. Every draw is fair even when the bars differ.'
+ }
+ if(k==='pay'){
+ const {raw,adjusted,cells}=simulate(n,x,y,seed)
+ s='<p>With low motivation, '+(50-x/2)+'% train on average. With high motivation, '+(50+x/2)+'% train. High motivation adds £12,000 to baseline pay. Everyone gets the same course effect plus individual differences in starting salary.</p><div class="cols"><div><small>Raw pay gap</small><div class="big">'+cash(raw)+'</div></div><div><small>Adjusted gap</small><div class="big">'+(hidden?'Hidden':cash(adjusted))+'</div></div></div>'
+ s+=hidden?'<p>We removed motivation from the analyst’s view. We cannot form comparable groups using that variable now.</p>':'<table><tr><th>Motivation</th><th>Untrained</th><th>Trained</th></tr>'+[0,2].map(i=>'<tr><td>'+(i?'High':'Low')+'</td>'+cells.slice(i,i+2).map(([num,sum])=>'<td>'+cash(sum/num)+'<br>n = '+num+'</td>').join('')+'</tr>').join('')+'</table>'
+ s+='<p>True effect '+cash(y)+'. Raw error '+cash(raw-y)+'. '+(hidden?'':Number.isFinite(adjusted)?'Adjusted error '+cash(adjusted-y)+'. Small cells can make this unstable.':'A comparison group is missing. Try less sorting.')+'</p><div class="actions"><button onclick="repeatPay()">Repeat 100 times</button><button onclick="csvPay()">Export CSV</button></div><p id="repeat"></p><p class="muted">Try zero effect and 90% sorting. Then try 100%. Does collecting more data restore the missing group?</p>'
+ }
+ if(k==='flags')s='<h3>'+['Descriptive · count withdrawals','Predictive · forecast next month','Green · test an offer','Amber · customers choose','Red · unsupported claim'][x]+'</h3>'+['Reconcile transactions, reversals and dates. No policy comparison is needed.','Validate predictions on later months. Do not use a forecast alone to claim a policy worked.','A random draw assigns offers. Verify the draw, keep both groups and track missing outcomes.','Customers opt into a rate. Check pre-existing balances, prior churn signals and overlap. Unrecorded reasons can still bias the comparison.','Everyone changed rate at once and you have only a post-change total. You cannot attribute the result to the rate from this alone. Seek earlier data and a credible comparison or redesign the rollout.'][x]
+ if(k==='value')s='<h3>Estimated net value per 100</h3><div class="big">'+cash(3*y-100*x)+'</div><p>3 × '+cash(y)+' less '+cash(100*x)+' in costs. If the real gain were zero, the result would be '+cash(-100*x)+'.</p>What is the most you would pay? At this value, the break-even cost is £'+(3*y/100).toFixed(2)+' per reminder using the observed gain.'
+ $('#result').innerHTML='<div class="sections">'+s+'</div>'
+}
+function repeatPay(){
+ let [x,y,n,z,h]=params.pay,a=0,b=0,m=0
+ for(let i=0;i<100;i++){let r=simulate(n,x,y,z+i);a+=r.raw-y;if(Number.isFinite(r.adjusted)){b+=r.adjusted-y;m++}}
+ $('#repeat').textContent='Mean signed error over 100 samples (estimated bias) · raw '+cash(a/100)+(h?'':'. Adjusted '+cash(b/m)+' across '+m+' valid samples. Missing comparisons are excluded.')
+}
+function csvPay(){
+ let [x,y,n,z,h]=params.pay,d=simulate(n,x,y,z).data
+ download('salary.csv',h?'id,trained,pay\n'+d.map(r=>[r[0],r[2],r[3]].join(',')).join('\n'):'id,motivation,trained,pay,without_training,with_training\n'+d.map(r=>r.join(',')).join('\n'),'text/csv')
+}
+
+// Short, optional bridges from stories to calculations. Python snippets use only built-ins.
+const methods=[
+['How often should we see a streak?', 'Every toss halves the chance that a streak is still alive. Of 16 equally likely four-toss sequences, only one is all heads. With 100 independent attempts, the chance of at least one perfect streak is over 99%. That tells you why a lucky story is easy to find.', 'attempts = 100\np_streak = 0.5 ** 4\nprint(1 - (1 - p_streak) ** attempts)', 'Doubling the number of people doubles the expected number of perfect streaks. Does it double any one person’s chance?'],
+['Trace a common cause','At 25°C the kiosk sells 88 cones and there are 3 rescues. At 30°C it sells 128 cones and there are 4 rescues. Look only at these two days and an extra 40 cones seems to come with one extra rescue. Now remove 40 cones on the hotter day. The two days have equal sales, but their rescue counts still differ.', 'def beach(temp, removed=0):\n    sales = max(0, (temp - 14)*8 - removed)\n    rescues = (temp - 15)//4 + 1\n    return sales, rescues\nprint(beach(25), beach(30), beach(30, 40))','How would you redraw the story if the kiosk also hired lifeguards from its sales revenue?'],
+['Who changes their mind?','In the high-risk group, 80 departures fall to 78. In the moderate-risk group, 30 fall to 22. A policy targeting moderate risk therefore prevents six more departures per 100 offers. These are invented averages. You cannot read them off a risk score.', 'for name, before, after in [("high",80,78), ("moderate",30,22)]:\n    print(name, before - after, "departures prevented")','Would your choice change if the bonus cost ten times as much for the moderate group?'],
+['Same average, different people','Imagine three walkers. Two gain an hour and one loses two. Their average effect is zero. A different group in which nobody changes would also average zero. An average alone does not tell us who benefited.', 'walk = [7, 8, 5]\nrest = [6, 7, 7]\ngains = [w-r for w,r in zip(walk, rest)]\nprint(gains, sum(gains)/len(gains))','If you could see only walking outcomes, what guesses about rest would reverse your conclusion?'],
+['What does “on average” mean?','Repeat the lottery with the same 100 people. Each experienced pupil has a one-half chance of an offer. Across repeated draws we expect 25 of the 50 experienced pupils to receive one. We can check this without knowing anyone’s marks.', 'from random import Random\nrng = Random(12)\npupils = [1]*50 + [0]*50\ncounts = [sum(rng.sample(pupils,50)) for _ in range(1000)]\nprint(sum(counts)/len(counts))','Does a balanced lottery make the school representative of the whole country?'],
+['Rebuild the salary gap by hand','Try ten people in each arm. Eight trained workers and two untrained workers are highly motivated. High motivation pays £44k and low motivation pays £32k. The course changes neither salary. The trained average is £41.6k and the untrained average is £34.4k. Comparing like with like gives a gap of zero at both levels.','trained = [44]*8 + [32]*2\nuntrained = [44]*2 + [32]*8\ndef mean(x): return sum(x)/len(x)\nprint(round(mean(trained)-mean(untrained),1))\nprint(0.5*(44-44) + 0.5*(32-32))','Why is 50% the appropriate weight for each group in this particular population?'],
+['Check the timeline','A saver receives a rate offer on 1 May. Their balance on 30 April is prior information. Their balance on 2 May might already reflect the offer. Adjusting for that later balance can remove part of the effect you want. In a real study, define when each field was measured and when it became available.', 'from datetime import date\noffer = date(2026,5,1)\nmeasured = [date(2026,4,30), date(2026,5,2)]\nprint([d for d in measured if d < offer])','What if a customer was told the offer was coming on 15 April? When might behaviour change?'],
+['What range fits the trial?','Imagine repeating the same trial many times. A difference of a few people can move the result a lot. The calculation below gives an approximate interval in percentage points for two independent groups. Its width is a reminder to check the scale of uncertainty before committing money.', 'from math import sqrt\na, b = .83, .80\nse = sqrt(a*(1-a)/100 + b*(1-b)/100)\nfor sign in (-1,1):\n    print(round(100*(a-b + sign*1.96*se),1))','What happens to the interval width if you quadruple both group sizes but keep the same proportions?']
+]
+function workshop(i){
+ let [title,s,code,challenge]=methods[i]
+ return '<details><summary>Worked example · '+title+'</summary><p>'+s+'</p><div class="note">'+challenge+'</div><details><summary>Try it in Python</summary><p class="muted">Optional · run in Python 3. These examples use only the standard library.</p><pre><code>'+code.replaceAll('<','&lt;')+'</code></pre><button onclick="download(\'example-'+i+'.py\',methods['+i+'][2],\'text/plain\')">Download example</button></details></details>'
+}
+function population(){
+ const y0=[6,7,7,6], y1=[7,8,5,6]
+ return '<details><summary>Try four people · hide the missing outcomes</summary><p>Imagine everyone has a copy. Only the simulator knows both sleep outcomes. Change who walks and watch the observed comparison move.</p><div id="pairs"></div></details>'
+}
+let mask=3,full=false
+function pairs(){
+ const y0=[6,7,7,6], y1=[7,8,5,6],a=[],b=[]
+ let rows=y0.map((r,i)=>{
+  const walk=mask>>i&1
+  ;(walk?a:b).push(walk?y1[i]:r)
+  return '<tr><td><button aria-label="Switch person '+(i+1)+'" onclick="mask^=1<<'+i+';pairs()">'+(walk?'Walk':'Rest')+'</button></td><td>'+(full||walk?y1[i]:'?')+'</td><td>'+(full||!walk?r:'?')+'</td><td>'+(full?y1[i]-r:'?')+'</td></tr>'
+ }).join('')
+ const avg=v=>v.reduce((n,e)=>n+e,0)/v.length
+ $('#pairs').innerHTML='<table><tr><th>Switch</th><th>Walk</th><th>Rest</th><th>Effect</th></tr>'+rows+'</table><p>Observed gap · '+(a.length&&b.length?(avg(a)-avg(b)).toFixed(2)+' hours':'Need both groups')+'</p><button onclick="full=!full;pairs()">'+(full?'Hide':'Reveal')+' both worlds</button>'+(full?'<p>True average effect · (1 + 1 − 2 + 0) ÷ 4 = 0 hours, whichever allocation you chose.</p>':'')
+}
+function drill(){
+ const i=Math.floor(Math.random()*words.length)
+ let choices=[i,(i+11)%words.length,(i+32)%words.length]
+ const offset=Math.floor(Math.random()*3)
+ choices=choices.slice(offset).concat(choices.slice(0,offset))
+ $('#drill').innerHTML='<div class="box">'+small('Name the concept')+'<h3>'+words[i][1]+'</h3>'+choices.map(j=>'<button class="choice" onclick="drillAnswer('+i+','+j+')">'+words[j][0]+'</button>').join('')+'<div aria-live="polite" id="danswer"></div></div>'
+}
+function drillAnswer(i,j){
+ $('#danswer').innerHTML=i===j?'<b>Correct.</b> '+words[i][2]+'<br><button class="solid" onclick="drill()">Another term →</button>':'<b>Try again.</b> '+words[j][0]+' means '+words[j][1].slice(0,1).toLowerCase()+words[j][1].slice(1)
+}
+
+
+const refs={"8":"https://www.theeffectbook.net/ch-Identification.html","9":"https://www.theeffectbook.net/ch-CausalDiagrams.html","20":"https://www.theeffectbook.net/ch-TreatmentEffects.html","23":"https://www.theeffectbook.net/ch-StatisticalAdjustment.html","24":"https://www.theeffectbook.net/ch-Matching.html","29":"https://www.theeffectbook.net/ch-InstrumentalVariables.html","30":"https://www.theeffectbook.net/ch-RegressionDiscontinuity.html"}
+const $=s=>document.querySelector(s),key='ce-foundations-v2',legacy='cause-effect-neighbours-v1',day=86400000
+const fresh=()=>({done:[],cards:{},answers:{},dark:false,level:0,page:0})
+let st=fresh(),labKey,activeCard,reviewExtra=false
+function read(k){try{return JSON.parse(localStorage.getItem(k))}catch{return null}}
+function valid(x){return Number.isInteger(x)&&x>=0&&x<lessons.length}
+function clean(x){
+ if(!x||!Array.isArray(x.done)||!x.done.every(valid)||!valid(x.page)||!Number.isInteger(x.level)||x.level<0||x.level>4)throw Error()
+ let z={...fresh(),done:[...new Set(x.done)],dark:!!x.dark,level:x.level,page:x.page}
+ lessons.forEach((l,i)=>{
+ let a=x.answers[i];if(a&&[0,1,2].includes(a.pick)&&[0,1,2].includes(a.conf))z.answers[i]={pick:a.pick,conf:a.conf}
+ let c=x.cards[i];if(c&&[c.due,c.stage,c.misses,c.last].every(v=>Number.isSafeInteger(v)&&v>=0&&v<9e14)&&c.stage<=7)z.cards[i]={due:c.due,stage:c.stage,misses:c.misses,last:c.last}
+ })
+ return z
+}
+try{st=clean(read(key))}catch{}
+function save(){
+ document.body.classList.toggle('dark',st.dark);$('#theme').setAttribute('aria-pressed',String(st.dark))
+ try{localStorage.setItem(key,JSON.stringify(st));$('#saved').textContent='Progress saved on this browser · '+xp()+' XP'}catch{$('#saved').textContent='Session only · Export before closing'}
+}
+const xp=()=>st.done.length*10+Object.values(st.cards).filter(c=>c.stage>=2).length*5
+function download(name,data,type='application/json'){
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)
+}
+function backup(){download('cause-effect.json',JSON.stringify({version:2,progress:st,caseStudy:read(legacy)}))}
+async function restore(file){
+ if(!file)return
+ try{
+ let x=JSON.parse(await file.text()),p=clean(x.progress),c=x.caseStudy
+ if(x.version!==2)throw Error()
+ if(c&&(!valid(c.page)||c.page>6||!Array.isArray(c.wins)||!c.wins.every(w=>typeof w==='string'&&/^(l[0-6]|q[0-9])$/.test(w))||![c.again,c.known].every(a=>Array.isArray(a)&&a.every(n=>Number.isInteger(n)&&n>=0&&n<15))))throw Error()
+ if(!confirm('Replace current foundation progress'+(c?' and case progress':'')+' with the backup?'))return
+ if(c)localStorage.setItem(legacy,JSON.stringify({page:c.page,wins:c.wins,known:c.known,again:c.again}))
+ st=p;render()
+ }catch{alert('Could not import this backup. Use a valid Cause & Effect export and allow browser storage.')}
+}
+function btn(h,t,style=''){return '<a class="btn '+style+'" href="#'+h+'">'+t+'</a>'}
+const small=t=>'<small>'+t+'</small>',readPage=s=>'<section class="read">'+s+'</section>'
+function tile(h,b,t,sub){return '<a class="tile" href="#'+h+'"><span class="badge">'+b+'</span><div><b>'+t+'</b><div class="muted">'+sub+'</div></div><span>→</span></a>'}
+function track(x){return '<div class="track"><div style="width:'+100*x+'%"></div></div>'}
+const due=()=>Object.keys(st.cards).map(Number).filter(i=>st.cards[i].due<=Date.now()).sort((i,j)=>st.cards[i].due-st.cards[j].due)
+function home(){
+ let next=st.done.includes(st.page)?lessons.findIndex((_,i)=>!st.done.includes(i)):st.page
+ return `<section class="hero"><small>01 &nbsp; / &nbsp; Foundations</small><h1>What makes<br>the <i>difference?</i></h1><p>Learn causal inference by changing one thing at a time. Start with a pair of lucky socks and work up to a real research paper.</p>${btn(next<0?'review':'lesson/'+next,(next<0?'Review lessons':Object.keys(st.answers).length?'Continue learning':'Start learning')+' &nbsp; →','solid')}<svg viewBox="0 0 740 450" preserveAspectRatio="xMaxYMax slice" aria-label="A lighthouse above a bay with two sailing boats" role="img">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#b6dfdb"/><stop offset="1" stop-color="#fff2ce"/></linearGradient><g id="pine"><path fill="#1f604d" d="M0 0L-23 1 -12 -17 -20 -16 -8 -39 -14 -35 0 -73 15 -35 9 -39 22 -16 14 -18 26 0Z"/><path fill="#154734" d="M0 -73L15 -35 9 -39 22 -16 14 -18 26 0H0Z"/></g><g id="boat"><path d="M-36 0H39L26 11H-24Z" fill="#18483e"/><path fill="#fffbee" d="M-32 -4L2 -72V-4Z"/><path fill="#df7648" d="M6 -55L34 -4H6Z"/><path d="M4 0V-74" stroke="#18483e" stroke-width="2"/></g></defs>
+<path fill="url(#sky)" d="M0 0H740V310H0Z"/><circle cx="412" cy="137" r="85" fill="#ffbd5c"/>
+<path fill="#fff8e6" d="M90 139Q114 120 142 126Q165 91 211 119Q238 117 265 139ZM410 97Q439 82 458 84Q494 49 522 81Q549 73 583 97ZM586 155Q612 150 627 143Q646 115 682 139Q711 141 737 155Z"/>
+<path d="M0 274L216 151 267 178 323 134 458 221 572 154 740 242V319H0" fill="#99c6b2"/><path fill="#72ac9a" d="M0 265L165 207 247 233 304 195 354 219 389 202 497 250 740 170V302H0"/>
+<path d="M0 277Q136 186 287 259L323 278H0M308 275L446 222 482 238 740 166V286Z" fill="#44867b"/>
+<path fill="#70bdaf" d="M0 278H740V450H0Z"/><path fill="#d4e9ca" d="M197 290L511 283 451 291 316 294 371 298 235 298ZM340 322H518L389 325ZM351 345H460L337 350ZM120 363H311L210 367Z"/>
+<use href="#boat" transform="translate(290 337) scale(.9)"/><use href="#boat" transform="translate(398 302) scale(.43)"/>
+<path d="M494 296L530 193 649 204 740 164V450H374L437 418 563 369 544 340 459 323Z" fill="#345b4f"/><path d="M467 319L504 271 520 237 541 252 518 296 516 336ZM513 396L626 290 643 354 588 384Z" fill="#58816a"/>
+<path d="M466 253Q503 217 564 222L740 175V290Q664 245 601 266T466 253Z" fill="#95b85d"/>
+<g transform="translate(560 228)"><path d="M-35 0L-20 -123H20L35 0" fill="#fff6da"/><path d="M-24 -89H24L28 -54H-28Z" fill="#d95b39"/><path d="M9 -122H20L35 0H10Z" fill="#374942" opacity=".18"/><path d="M-9 0V-23Q0 -35 9 -23V0M-4 -106H4V-93H-4ZM-4 -76H4V-63H-4ZM-29 -118H29V-127H-29ZM-21 -127V-157H21V-127ZM-28 -157L0 -180 28 -157Z" fill="#16463e"/><path d="M0 -179V-192M-34 -138H34V-121H-34ZM-26 -138V-121M26 -138V-121" stroke="#16463e" fill="none" stroke-width="3"/><path d="M-15 -151H15V-131H-15Z" fill="#ffce6d"/><path d="M-7 -152V-130M7 -152V-130" stroke="#16463e" stroke-width="3"/></g>
+<use href="#pine" transform="translate(707 232) scale(1.64)"/><use href="#pine" transform="translate(664 220)"/><path fill="#fff0c8" d="M593 235V198L617 178H646L666 199V235Z"/><path fill="#df6642" d="M612 173H646L673 199H637Z"/><path d="M585 201L613 174 639 200H671" fill="none" stroke="#234a40" stroke-width="4"/><path d="M606 235V210H619V235M645 209H656V221H645" fill="#225047"/>
+<path d="M740 236Q656 234 585 270Q664 274 740 346V450H296Q436 394 495 323Q561 239 740 227" fill="#71994d"/>
+<path d="M588 238Q641 244 605 262C504 298 602 294 652 345L703 345Q675 312 600 296Q533 282 617 265Q646 241 588 238" fill="#f9da94"/>
+<use href="#pine" transform="translate(730 378) scale(2.1)"/><use href="#pine" transform="translate(674 391) scale(1.6)"/><use href="#pine" transform="translate(490 391) scale(1.15)"/>
+<path fill="#184d41" d="M0 450V372Q130 348 280 413Q399 437 472 391Q558 344 586 363Q642 301 740 345V450Z"/><path d="M272 73q14 -3 21 9q4 -12 19 -11M318 58q10 -1 16 7q4 -10 14 -9M350 107q11 -3 18 6q4 -9 14 -8" fill="none" stroke="#244f43" stroke-width="3" stroke-linecap="round"/>
+</svg>
+</section>
+ <div class="homegrid"><section><div class="row head"><h2>Your learning path</h2>${small(st.done.length+' / 8 passed')}</div>${track(st.done.length/8)}
+ ${lessons.map((l,i)=>tile('lesson/'+i,st.done.includes(i)?'✓':'0'+(i+1),l[0],['Coincidence','Common causes','Prediction and intervention','Counterfactuals','Random assignment','Confounding','Choosing a design','Uncertainty and costs'][i])).join('')}
+ ${btn('map','Explore all 10 modules →')}</section>
+ <section><div class="row head"><h2>Study tools</h2></div>
+ <a class="feature panel peach" href="#lab/5"><small>Interactive lab ↗</small><svg viewBox="0 0 320 104" aria-hidden="true"><g stroke="#7b633c" stroke-width="2" fill="none"><path d="M62 76L154 24 258 76M62 76H258" stroke-dasharray="6 5"/></g><circle cx="61" cy="75" r="24" fill="#206a58"/><circle cx="157" cy="27" r="24" fill="#e78842"/><circle cx="258" cy="75" r="24" fill="#183f3a"/><path stroke="white" stroke-width="3" fill="none" d="M50 75H72M61 64V86M147 27H167M248 70H268M248 79H268"/></svg><h3>The salary illusion</h3><p>Can a useless course look valuable? Create a workforce and find out.</p></a>
+ ${tile('review',due().length,'Flashcards','Due for review now')}${tile('case','↗','The neighbour effect','Research case · Chile')}${tile('sources','?','How to study','Reading and sources')}</section></div>`
+}
+const depth=['Explore','Understand','Apply','Master','Research']
+function lesson(i){
+ st.page=i;labKey=lessons[i][4];let l=lessons[i],a=st.answers[i]
+ return readPage('<div class="row">'+small('Foundations · '+(i+1)+' of 8')+btn('map','Curriculum')+'</div><div class="steps">'+lessons.map((v,j)=>'<a title="'+v[0]+'" class="'+(i===j?'active':'')+'" href="#lesson/'+j+'">'+(st.done.includes(j)?'✓':j+1)+'</a>').join('')+'</div><article class="panel"><h1>'+l[0]+'</h1><p>'+l[1]+'</p><div class="note">'+small('Make a prediction')+'<h3>'+l[2][0]+'</h3><label>How sure are you? <select id="conf">'+['Guessing','Fairly sure','Very sure'].map((s,j)=>'<option '+(a?.conf===j?'selected':'')+'>'+s+'</option>').join('')+'</select></label>'+options(l[2],'predict',a?.pick)+'</div><div id="body"></div></article>')
+}
+function options(q,fn,selected){
+ return q[1].split('|').map((s,i)=>'<button class="choice '+(selected===i?'selected':'')+'" '+(selected!=null?'disabled':'')+' onclick="'+fn+'('+i+')">'+('ABC'[i])+'. '+s+'</button>').join('')
+}
+function predict(pick){st.answers[st.page]={pick,conf:$('#conf').selectedIndex};save();let e=$('.note');e.querySelector('select').disabled=true;e.querySelectorAll('button').forEach((b,i)=>{b.disabled=true;b.classList.toggle('selected',i===pick)});explain();$('#body').scrollIntoView({block:'start'})}
+function explain(){
+ const l=lessons[st.page],a=st.answers[st.page]
+ if(!a)return
+ $('#conf').disabled=true
+ $('#body').innerHTML=small(a.pick===l[2][2]?'You spotted it':'Reconsider · '+ 'ABC'[l[2][2]]+' is the best answer')+'<p>'+l[3]+'</p><div id="lab">'+lab(labKey)+'</div><div id="depth"></div>'+workshop(st.page)+'<h3>Now change the setting</h3><p>'+l[9][0]+'</p><div id="transfer">'+options(l[9],'transfer')+'</div><div id="feedback" aria-live="polite"></div>'
+ results();deeper(st.level);if(labKey==='world')pairs()
+}
+function deeper(d){
+ st.level=d;save();let l=lessons[st.page]
+ $('#depth').innerHTML='<div class="row">'+small('Choose your depth')+'<select aria-label="Explanation level" onchange="deeper(this.selectedIndex)">'+depth.map((x,i)=>'<option '+(i===d?'selected':'')+'>'+x+'</option>').join('')+'</select></div><div class="note">'+terms(d?l[4+d]:l[11])+'</div><div class="actions"><button '+(!d?'disabled':'')+' onclick="deeper('+(d-1)+')">Explain this more simply</button><button '+(d===4?'disabled':'')+' onclick="deeper('+(d+1)+')">Take me deeper</button></div><details><summary>Terms in this lesson</summary>'+terms(l[5])+'</details>'
+}
+function transfer(j){
+ let i=st.page,l=lessons[i],q=l[9],ok=j===q[2],first=!st.done.includes(i)
+ if(ok){if(first)st.done.push(i);if(!st.cards[i])st.cards[i]={stage:0,due:Date.now(),last:0,misses:0};save();$('#transfer').innerHTML=options(q,'transfer',j);$('.steps').children[i].textContent='✓'}
+ $('#feedback').innerHTML='<div class="box"><b>'+(ok?first?'Correct · +10 XP':'Correct':'Try once more')+'</b><p>'+q[3]+'</p></div>'+(ok?'<h3>Explain it aloud</h3><p>'+l[10]+'</p><details><summary>Compare your explanation</summary>'+l[11]+'</details><p class="muted">This lesson is in your review deck. A correct check is a first step. Recall it again on another day.</p><div class="actions">'+btn(i===7?'case':'lesson/'+(i+1),i===7?'Try the research case →':'Next lesson →','solid')+btn('review','Review')+btn('sources','Sources')+'</div>':'')
+ $('#feedback').scrollIntoView({block:'nearest'})
+}
+function terms(s){return s.replace(/\[(.*?)\]/g,(_,w)=>wordLink(words.findIndex(v=>v[0].toLowerCase()===w.toLowerCase()),w))}
+function wordLink(i,w){return '<button class="word" onclick="define('+i+')">'+w+'</button>'}
+function define(i){
+ const [term,def,ex]=words[i]
+ $('#entry').innerHTML=small('Glossary')+'<h2>'+term+'</h2><p>'+def+'</p><div class="box">'+ex+'</div><details><summary>Recall check · name the idea</summary><p>Read the example, close this panel and explain '+term.toLowerCase()+' in your own words. What would change if you used a different comparison?</p></details>'
+ $('dialog').showModal()
+}
+function search(s=''){
+ let matches=words.map((w,i)=>[...w,i]).filter(w=>w.slice(0,3).join(' ').toLowerCase().includes(s.trim().toLowerCase())).sort((a,b)=>a[0].localeCompare(b[0]))
+ $('#list').innerHTML='<p class="muted">'+matches.length+' matches · Select a term for an example.</p>'+matches.map(([t,d,e,i])=>'<div class="panel" style="margin-bottom:8px">'+wordLink(i,t)+'<div>'+d+'</div></div>').join('')
+}
+
+function schedule(c,grade,now){
+ // 10 min, then 1, 3, 7, 14, 30, 60 and 120 days. No early advancement.
+ const stage=grade?Math.min(7,c.stage+1):0
+ return {last:now,due:now+(stage?[0,1,3,7,14,30,60,120][stage]*day:600000),stage,misses:c.misses+Number(!grade)}
+}
+const when=t=>t<=Date.now()?'Due now':new Date(t).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})
+function review(){
+ activeCard=due()[0]
+ let ids=Object.keys(st.cards).map(Number).sort((i,j)=>st.cards[i].due-st.cards[j].due)
+ return readPage(small('Spaced recall')+'<h1>Review deck</h1><p>Pass a lesson check to add a card. Say the answer aloud before revealing it. A miss returns in ten minutes. A recall returns after 1, 3, 7, 14, 30, 60 and then 120 days.</p><div id="front"></div><h2>Schedule</h2>'+(ids.map(i=>tile('lesson/'+i,i+1,lessons[i][0],when(st.cards[i].due)+' · '+st.cards[i].stage+' interval steps · '+st.cards[i].misses+' misses')).join('')||btn('lesson/0','Start the first lesson →','solid'))+btn('review','Refresh due cards'))
+}
+function showCard(i=activeCard){
+ activeCard=i;let c=st.cards[i]
+ if(!c){$('#front').innerHTML='<p>No cards due. '+(st.done.length?'<button onclick="showCard(st.done[0])">Practise early</button>':'')+'</p>';return}
+ $('#front').innerHTML=small(c.due>Date.now()?'Extra practice · schedule unchanged':due().length+' due')+'<div class="card">'+lessons[i][10]+'</div><button class="solid" onclick="reveal()">Reveal answer</button>'
+}
+function reveal(){
+ let i=activeCard,c=st.cards[i]
+ $('#front').innerHTML='<div class="card">'+lessons[i][11]+'</div><div class="actions">'+(c.due<=Date.now()?'<button onclick="rate(0)">Again · 10 min</button><button class="solid" onclick="rate(1)">Recalled · '+[1,3,7,14,30,60,120,120][c.stage]+'d</button>':'<button onclick="showCard(st.done[(st.done.indexOf(activeCard)+1)%st.done.length])">Next practice card</button>')+btn('lesson/'+i,'Revisit lesson')+'</div>'
+}
+function rate(g){let i=activeCard;if(st.cards[i].due<=Date.now())st.cards[i]=schedule(st.cards[i],g,Date.now());render()}
+function dashboard(){
+ let wrong=Object.keys(st.answers).filter(i=>st.answers[i].pick!==lessons[i][2][2]),sure=Object.keys(st.answers).filter(i=>st.answers[i].conf===2),c=read(legacy)
+ return readPage(small('Your progress')+'<h1>'+xp()+' XP earned</h1>'+track(st.done.length/8)+'<p>'+st.done.length+' of 8 transfer checks passed · '+Object.values(st.cards).filter(c=>c.stage>=2).length+' cards recalled on a later review. Each check earns 10 XP. Each card at step two or above counts for another 5 XP.</p>'+tile('review',due().length,'Review due cards','Self-rated recall · separate from lesson checks')+'<h3>Check your confidence</h3><p>Of '+sure.length+' predictions marked very sure, '+sure.filter(i=>wrong.includes(i)).length+' were off. '+(wrong.length?'Try these ideas again in the lab.':'Make predictions as you work through lessons.')+'</p>'+wrong.map(i=>tile('lab/'+i,'↗',lessons[i][0],'Revisit the simulation')).join('')+'<h3>Research case</h3><p>'+(c?.wins?.length||0)+' of 17 checks passed · '+(c?.known?.length||0)+' of 15 cards known. Original case progress is tracked separately.</p><details><summary>Back up or move your progress</summary><p>Saved on this browser only. Export before switching devices or domains. Imports replace the corresponding saved records.</p><button onclick="backup()">Export JSON</button><label>Import backup<input type="file" accept=".json" onchange="restore(this.files[0])"></label></details><details><summary>Reset foundations</summary><button onclick="if(confirm(\'Clear foundation progress? The study is unaffected.\')){st=fresh();render()}">Clear foundation progress</button></details>')
+}
+function curriculum(){
+ const req=['No prerequisites','Optional refresher after 0','After 0 · glossary available now','After 0, 1, 2','After 0, 2','After 1, 3','After 3, 4, 5','After 3, 4, 5','After 6 and regression','After 6, 7 · optional 8']
+ return readPage(small('Course map · Phase 1')+'<h1>From stories to studies</h1><p>Start at 0 for the eight live lessons. Open any module to see its scope. Modules 1–9 are the planned syllabus. Their full courses are still to come.</p><div class="box"><b>Suggested routes</b><br>Beginner · 0 → 1 → 2 → 3<br>Practitioner · 0 → 3 → 4 → 5 → 6 → 8<br>Research · 3 → 4 → 6 → 7 → 9<br>Available now · '+btn('case','Research case')+' '+btn('glossary','Glossary')+'</div>'+roadmap.map(([title,topics],i)=>'<details><summary>'+i+' · '+title+'<br><span class="muted">'+(i?'Planned':'Available')+' · '+req[i]+'</span></summary>'+(!i?btn('lesson/0','Begin foundations'):'')+'<ul>'+topics.map(t=>'<li>'+t+'</li>').join('')+'</ul></details>').join('')+'<h2>Specialist pathways · planned</h2><p>Data readiness and study design · Python, R, SQL and PySpark · Explainability and interpretation · Policy and decision analysis · Paper replication.</p>')
+}
+function sources(){return readPage(small('Field notes')+'<h1>How to study</h1><p>Start with a guess, even if you are unsure. Change one slider, predict the next result and describe why it changed. Solve the new example before opening your notes. Use the review deck on a later day.</p><h3>Five levels</h3><p>Explore gives the story. Understand adds vocabulary. Apply suggests a design. Master tests failure modes. Research highlights a technical limitation. Each is a short lens on this introduction.</p><h3>Further reading</h3><p>Nick Huntington-Klein, <i>The Effect</i>. Use these chapters alongside the foundations.</p><ul>'+[['8','Lessons 1–3 and 7 · Identification'],['20','Lessons 4–5 · Treatment effects'],['9','Lessons 2 and 6 · Causal diagrams'],['23','Lesson 6 · Regression and adjustment'],['24','Lesson 6 · Matching'],['29','Research case · Instrumental variables'],['30','Research case · Regression discontinuity']].map(([id,t])=>'<li><a href="'+refs[id]+'">'+t+' ↗</a></li>').join('')+'</ul><p><a href="https://cep.lse.ac.uk/pubs/download/dp1653.pdf">Barrios Fernández, CEP 1653 (2019)</a> · Figure 2 and Table 2. The case uses rounded estimates. All other populations, salaries and business examples are invented for learning.</p><p><a href="https://pdf.retrievalpractice.org/SpacingGuide.pdf">Spaced retrieval practice guide</a>. This site uses a simple expanding schedule. The chosen intervals are a design choice.</p>'+btn('home','Back to learning'))}
+function render(){
+ let [h,id]=location.hash.slice(1).split('/'),i=valid(+id)?+id:0
+ if(!['home','lesson','map','lab','glossary','review','progress','case','sources'].includes(h))h='home'
+ let nav=[['home','Learn'],['map','Course map'],['lab','Playground'],['glossary','Glossary'],['review','Review'],['progress','Progress']]
+ $('nav').innerHTML=nav.map(([k,t])=>'<a class="'+(k===h||k==='home'&&['lesson','case'].includes(h)?'active':'')+'" href="#'+k+'">'+t+'</a>').join('')
+ let html=''
+ if(h==='home')html=home()
+ if(h==='lesson')html=lesson(i)
+ if(h==='map')html=curriculum()
+ if(h==='case')html='<div class="row"><h2>The original research case</h2>'+btn('home','← Foundations')+'</div><p>Ready for the loan cut-off? Try the original seven lessons, cards and challenge below.</p><iframe title="The neighbour effect"></iframe>'
+ if(h==='glossary')html=readPage(small(words.length+' entries')+'<h1>Glossary</h1><button onclick="drill()">Quiz me on a term</button><div id="drill"></div><br><input type="search"  aria-label="Search glossary" placeholder="Try overlap, SHAP or eligibility" oninput="search(this.value)"><div id="list"></div>')
+ if(h==='progress')html=dashboard()
+ if(h==='review')html=review()
+ if(h==='lab'){
+ labKey=lessons[i][4]
+ html=readPage(small('Causal playground')+'<h1>'+names[i]+'</h1><select aria-label="Select experiment" onchange="location.hash=\'lab/\'+this.selectedIndex">'+names.map((n,j)=>'<option '+(i===j?'selected':'')+'>'+n+'</option>').join('')+'</select><p class="sections">'+lessons[i][1]+'</p><div id="lab">'+lab(labKey)+'</div>'+btn('lesson/'+i,'Related lesson →','solid')+'<details><summary>Behind the experiment</summary>'+terms(lessons[i][7])+'<p>'+terms(lessons[i][8])+'</p></details>')
+ }
+ if(h==='sources')html=sources()
+ $('main').innerHTML=html
+ if(h==='case')$('iframe').srcdoc=original
+ if(h==='glossary')search()
+ if(h==='review')showCard()
+ if(h==='lab'){results();if(i===3)pairs()}
+ if(h==='lesson')explain()
+ document.title=($('h1')?.textContent||'Research case')+' · Cause & Effect'
+ save();window.scrollTo(0,0)
+}
+window.addEventListener('hashchange',render)
+render()
+
+
 </script></html>
